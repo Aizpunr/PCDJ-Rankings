@@ -34,7 +34,7 @@ def test_log_alone_reproduces_saved(n):
 # still have to reproduce WITH it: exclusion must not mean no coverage.
 # Cup -> number of overrides. 44, 49, 57 (its second), 59 and 60 are left-the-game
 # times of a round's slowest finisher, which the old upper bound threw away.
-LIVELOG_OVERRIDES = {43: 1, 44: 1, 49: 1, 57: 2, 58: 1, 59: 1, 60: 1}
+LIVELOG_OVERRIDES = {43: 1, 44: 1, 49: 1, 57: 2, 58: 1, 59: 1, 60: 1, 61: 1}
 
 
 @pytest.mark.parametrize('n', [n for n in LIVELOG_OVERRIDES if n in CUPS])

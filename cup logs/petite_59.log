@@ -2734,3 +2734,15 @@
 [Info   :Zeepkist GTR] 21:17:51 Received HTTP response headers after 265.4312ms - 200
 [Info   :Zeepkist GTR] 21:17:51 End processing HTTP request after 265.6335ms - 200
 [Info   :Zeepkist GTR] 21:17:51 End processing HTTP request after 271.0698ms - 200
+[Info   :RoundLeaderboardTab] Drawing leaderboard -> forwarding to Instance.DrawTabLeaderboard()
+[Error  :     TeamX]  [TEAMX] Operation failed: Client is already disconnected.
+[Info   :Zeepkist Bingo] [BINGO] Application quitting - force disposing WebSocket
+[Info   :Zeepkist Bingo] [WEBSOCKET] Force disposed
+[Info   :GrindTracker] [GrindTracker] Saved (application quit): 0:18 | 2 attempts | 0 finishes
+[Info   :Zeepkist Bingo] [WEBSOCKET] Force disposed
+[Error  :LeaderboardApi] Unhandled exception in RemoveTab: System.NullReferenceException: Object reference not set to an instance of an object
+  at ZeepSDK.Leaderboard.LeaderboardApi.RemoveTab (ZeepSDK.Leaderboard.ILeaderboardTab tab) [0x00000] in D:\a\ZeepSDK\ZeepSDK\ZeepSDK\Leaderboard\LeaderboardApi.cs:114 
+[Info   :Zeepkist RTM] 21:18:09 Application is shutting down...
+[Info   :Zeepkist RTM] 21:18:09 Unpatching
+[Error  :ZtreamerBot] Exception: Thread was being aborted.
+[Info   :ZtreamerBot] UDP listener stopped.

@@ -1,0 +1,261 @@
+[
+  {
+    "pos": 1,
+    "name": "justMaki",
+    "time": 22.99387,
+    "round": null,
+    "note": "winner"
+  },
+  {
+    "pos": 2,
+    "name": "Lexer",
+    "time": 23.06342,
+    "round": 16,
+    "note": "cotd"
+  },
+  {
+    "pos": 3,
+    "name": "Sterben",
+    "time": 22.62827,
+    "round": 15,
+    "note": "cotd"
+  },
+  {
+    "pos": 4,
+    "name": "Jake",
+    "time": 23.13663,
+    "round": 14,
+    "note": "cotd"
+  },
+  {
+    "pos": 5,
+    "name": "[KBW]microways",
+    "time": 22.62083,
+    "round": 13,
+    "note": "cotd"
+  },
+  {
+    "pos": 6,
+    "name": "[ZET]Stick",
+    "time": null,
+    "round": 12,
+    "note": "dnf"
+  },
+  {
+    "pos": 7,
+    "name": "[LPTP]Kernkob",
+    "time": 22.60404,
+    "round": 11,
+    "note": "cotd"
+  },
+  {
+    "pos": 8,
+    "name": "Minkus",
+    "time": 22.6569,
+    "round": 11,
+    "note": "cotd"
+  },
+  {
+    "pos": 9,
+    "name": "icRS",
+    "time": 23.37683,
+    "round": 10,
+    "note": "cotd"
+  },
+  {
+    "pos": 10,
+    "name": "[AC9K]agix",
+    "time": 23.422,
+    "round": 10,
+    "note": "LIVE_OVERRIDE_DNF"
+  },
+  {
+    "pos": 11,
+    "name": "Noxitu",
+    "time": 22.82549,
+    "round": 9,
+    "note": "cotd"
+  },
+  {
+    "pos": 12,
+    "name": "Gimpel",
+    "time": 22.88598,
+    "round": 9,
+    "note": "cotd"
+  },
+  {
+    "pos": 13,
+    "name": "[CSC] redal",
+    "time": 23.34098,
+    "round": 8,
+    "note": "cotd"
+  },
+  {
+    "pos": 14,
+    "name": "[CSC]IronDragon111000",
+    "time": 23.48237,
+    "round": 8,
+    "note": "cotd"
+  },
+  {
+    "pos": 15,
+    "name": "Azalea",
+    "time": 23.87002,
+    "round": 8,
+    "note": "cotd"
+  },
+  {
+    "pos": 16,
+    "name": "[MMM]Victor",
+    "time": 22.84719,
+    "round": 7,
+    "note": "cotd"
+  },
+  {
+    "pos": 17,
+    "name": "[T7]Heart",
+    "time": 22.86528,
+    "round": 7,
+    "note": "cotd"
+  },
+  {
+    "pos": 18,
+    "name": "Matic_D",
+    "time": null,
+    "round": 7,
+    "note": "dnf"
+  },
+  {
+    "pos": 19,
+    "name": "aizpun",
+    "time": 23.85285,
+    "round": 6,
+    "note": "cotd"
+  },
+  {
+    "pos": 20,
+    "name": "Kodiak",
+    "time": 24.30629,
+    "round": 6,
+    "note": "cotd"
+  },
+  {
+    "pos": 21,
+    "name": "Hi Im Yolo",
+    "time": null,
+    "round": 6,
+    "note": "dnf"
+  },
+  {
+    "pos": 22,
+    "name": "yyrrrb",
+    "time": 22.97211,
+    "round": 5,
+    "note": "cotd"
+  },
+  {
+    "pos": 23,
+    "name": "SuperHeavy",
+    "time": 23.00726,
+    "round": 5,
+    "note": "cotd"
+  },
+  {
+    "pos": 24,
+    "name": "DeiRex",
+    "time": 23.26733,
+    "round": 5,
+    "note": "cotd"
+  },
+  {
+    "pos": 25,
+    "name": "Six",
+    "time": 23.88616,
+    "round": 4,
+    "note": "cotd"
+  },
+  {
+    "pos": 26,
+    "name": "perdant",
+    "time": 23.92054,
+    "round": 4,
+    "note": "cotd"
+  },
+  {
+    "pos": 27,
+    "name": "gilgool",
+    "time": null,
+    "round": 4,
+    "note": "dnf"
+  },
+  {
+    "pos": 28,
+    "name": "timesprout",
+    "time": 24.42594,
+    "round": 3,
+    "note": "cotd"
+  },
+  {
+    "pos": 29,
+    "name": "ActuallyRuben",
+    "time": 25.269,
+    "round": 3,
+    "note": "cotd"
+  },
+  {
+    "pos": 30,
+    "name": "Hunter",
+    "time": null,
+    "round": 3,
+    "note": "dnf"
+  },
+  {
+    "pos": 31,
+    "name": "マイゴデス",
+    "time": 26.02331,
+    "round": 2,
+    "note": "cotd"
+  },
+  {
+    "pos": 32,
+    "name": "Shinikage221",
+    "time": 26.16069,
+    "round": 2,
+    "note": "cotd"
+  },
+  {
+    "pos": 33,
+    "name": "[CSC] PlusMicron",
+    "time": null,
+    "round": 2,
+    "note": "dnf"
+  },
+  {
+    "pos": 34,
+    "name": "Dango the Mango",
+    "time": null,
+    "round": 1,
+    "note": "dnf"
+  },
+  {
+    "pos": 34,
+    "name": "Der fürchterliche Chancentod",
+    "time": null,
+    "round": 1,
+    "note": "dnf"
+  },
+  {
+    "pos": 34,
+    "name": "[CSC] variableferret",
+    "time": null,
+    "round": 1,
+    "note": "dnf"
+  },
+  {
+    "pos": 34,
+    "name": "[MBT] MOW BIG T",
+    "time": null,
+    "round": 1,
+    "note": "dnf"
+  }
+]

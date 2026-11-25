@@ -175,5 +175,27 @@
     "excluded": [
       "Diabler"
     ]
+  },
+  "Petite Cup 61": {
+    "season": "Season 4",
+    "round": "Round 11",
+    "xlsx": "Petite Cups 61-65.xlsx",
+    "date": "2026-11-25",
+    "community": 60,
+    "maps": [
+      {
+        "name": "PCDJ #60 - Piccola",
+        "mapper": "Mokster"
+      },
+      {
+        "name": "PCDJ #60 - Purpura Vojo",
+        "mapper": "Mokster"
+      }
+    ],
+    "maps_label": "Maps: PCDJ #60 - Piccola by Mokster + PCDJ #60 - Purpura Vojo by Mokster",
+    "excluded": [
+      "[CSC] variableferret"
+    ],
+    "created_xlsx": true
   }
 }
