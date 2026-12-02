@@ -197,5 +197,27 @@
       "[CSC] variableferret"
     ],
     "created_xlsx": true
+  },
+  "Petite Cup 62": {
+    "season": "Season 4",
+    "round": "Round 12",
+    "xlsx": "Petite Cups 61-65.xlsx",
+    "date": "2026-12-02",
+    "community": 61,
+    "maps": [
+      {
+        "name": "PCDJ #61 - LKat Map",
+        "mapper": "LKat"
+      },
+      {
+        "name": "PCDJ #61 - Victor Map",
+        "mapper": "Victor"
+      }
+    ],
+    "maps_label": "Maps: PCDJ #61 - LKat Map by LKat + PCDJ #61 - Victor Map by Victor",
+    "excluded": [
+      "[MMM]Victor",
+      "[D34D] An Actual g00se"
+    ]
   }
 }

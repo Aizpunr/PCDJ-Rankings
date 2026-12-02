@@ -15660,18 +15660,84 @@
   "Season 4": {
     "type": "season",
     "total_events": 19,
-    "rounds_played": 11,
-    "rounds_regular": 11,
+    "rounds_played": 12,
+    "rounds_regular": 12,
     "rounds_special": 0,
     "best_of": 13,
     "drops_active": false,
     "points_scale": 20,
     "rankings": [
       {
+        "name": "justMaki",
+        "points": 1400,
+        "points_all": 1400,
+        "rounds": 9,
+        "wins": 2,
+        "podiums": {
+          "gold": 2,
+          "silver": 3,
+          "bronze": 1
+        },
+        "top5": 7,
+        "avg_pts": 155.6,
+        "avg_pos": 3.2,
+        "best_single": 200,
+        "best_pos": 1,
+        "dropped": 0,
+        "history": [
+          {
+            "r": "Round 1",
+            "p": 180,
+            "pos": 2
+          },
+          {
+            "r": "Round 3",
+            "p": 160,
+            "pos": 3
+          },
+          {
+            "r": "Round 4",
+            "p": 200,
+            "pos": 1
+          },
+          {
+            "r": "Round 6",
+            "p": 100,
+            "pos": 6
+          },
+          {
+            "r": "Round 7",
+            "p": 120,
+            "pos": 5
+          },
+          {
+            "r": "Round 8",
+            "p": 180,
+            "pos": 2
+          },
+          {
+            "r": "Round 9",
+            "p": 80,
+            "pos": 7
+          },
+          {
+            "r": "Round 11",
+            "p": 200,
+            "pos": 1
+          },
+          {
+            "r": "Round 12",
+            "p": 180,
+            "pos": 2
+          }
+        ],
+        "rank": 1
+      },
+      {
         "name": "JakeAdjacent",
         "points": 1300,
         "points_all": 1300,
-        "rounds": 11,
+        "rounds": 12,
         "wins": 2,
         "podiums": {
           "gold": 2,
@@ -15679,8 +15745,8 @@
           "bronze": 2
         },
         "top5": 7,
-        "avg_pts": 118.2,
-        "avg_pos": 5.4,
+        "avg_pts": 108.3,
+        "avg_pos": 5.8,
         "best_single": 200,
         "best_pos": 1,
         "dropped": 0,
@@ -15739,76 +15805,20 @@
             "r": "Round 11",
             "p": 140,
             "pos": 4
-          }
-        ],
-        "rank": 1
-      },
-      {
-        "name": "justMaki",
-        "points": 1220,
-        "points_all": 1220,
-        "rounds": 8,
-        "wins": 2,
-        "podiums": {
-          "gold": 2,
-          "silver": 2,
-          "bronze": 1
-        },
-        "top5": 6,
-        "avg_pts": 152.5,
-        "avg_pos": 3.4,
-        "best_single": 200,
-        "best_pos": 1,
-        "dropped": 0,
-        "history": [
-          {
-            "r": "Round 1",
-            "p": 180,
-            "pos": 2
           },
           {
-            "r": "Round 3",
-            "p": 160,
-            "pos": 3
-          },
-          {
-            "r": "Round 4",
-            "p": 200,
-            "pos": 1
-          },
-          {
-            "r": "Round 6",
-            "p": 100,
-            "pos": 6
-          },
-          {
-            "r": "Round 7",
-            "p": 120,
-            "pos": 5
-          },
-          {
-            "r": "Round 8",
-            "p": 180,
-            "pos": 2
-          },
-          {
-            "r": "Round 9",
-            "p": 80,
-            "pos": 7
-          },
-          {
-            "r": "Round 11",
-            "p": 200,
-            "pos": 1
+            "r": "Round 12",
+            "p": 0,
+            "pos": 11
           }
         ],
         "rank": 2
       },
       {
         "name": "Sterben",
-        "points": 1000,
-        "points_all": 1000,
-        "rounds": 10,
+        "points": 1100,
+        "points_all": 1100,
+        "rounds": 11,
         "wins": 0,
         "podiums": {
           "gold": 0,
@@ -15871,9 +15881,161 @@
             "r": "Round 11",
             "p": 160,
             "pos": 3
+          },
+          {
+            "r": "Round 12",
+            "p": 100,
+            "pos": 6
           }
         ],
         "rank": 3
+      },
+      {
+        "name": "Quickracer10",
+        "points": 1060,
+        "points_all": 1060,
+        "rounds": 11,
+        "wins": 1,
+        "podiums": {
+          "gold": 1,
+          "silver": 1,
+          "bronze": 2
+        },
+        "top5": 6,
+        "avg_pts": 96.4,
+        "avg_pos": 9.5,
+        "best_single": 200,
+        "best_pos": 1,
+        "dropped": 0,
+        "history": [
+          {
+            "r": "Round 1",
+            "p": 0,
+            "pos": 25
+          },
+          {
+            "r": "Round 2",
+            "p": 0,
+            "pos": 18
+          },
+          {
+            "r": "Round 3",
+            "p": 140,
+            "pos": 4
+          },
+          {
+            "r": "Round 4",
+            "p": 120,
+            "pos": 5
+          },
+          {
+            "r": "Round 5",
+            "p": 160,
+            "pos": 3
+          },
+          {
+            "r": "Round 6",
+            "p": 0,
+            "pos": 27
+          },
+          {
+            "r": "Round 7",
+            "p": 40,
+            "pos": 9
+          },
+          {
+            "r": "Round 8",
+            "p": 60,
+            "pos": 8
+          },
+          {
+            "r": "Round 9",
+            "p": 200,
+            "pos": 1
+          },
+          {
+            "r": "Round 10",
+            "p": 180,
+            "pos": 2
+          },
+          {
+            "r": "Round 12",
+            "p": 160,
+            "pos": 3
+          }
+        ],
+        "rank": 4
+      },
+      {
+        "name": "Lexer",
+        "points": 960,
+        "points_all": 960,
+        "rounds": 10,
+        "wins": 1,
+        "podiums": {
+          "gold": 1,
+          "silver": 1,
+          "bronze": 0
+        },
+        "top5": 3,
+        "avg_pts": 96.0,
+        "avg_pos": 6.4,
+        "best_single": 200,
+        "best_pos": 1,
+        "dropped": 0,
+        "history": [
+          {
+            "r": "Round 1",
+            "p": 20,
+            "pos": 10
+          },
+          {
+            "r": "Round 2",
+            "p": 60,
+            "pos": 8
+          },
+          {
+            "r": "Round 3",
+            "p": 200,
+            "pos": 1
+          },
+          {
+            "r": "Round 4",
+            "p": 0,
+            "pos": 13
+          },
+          {
+            "r": "Round 5",
+            "p": 100,
+            "pos": 6
+          },
+          {
+            "r": "Round 6",
+            "p": 80,
+            "pos": 7
+          },
+          {
+            "r": "Round 8",
+            "p": 100,
+            "pos": 6
+          },
+          {
+            "r": "Round 10",
+            "p": 100,
+            "pos": 6
+          },
+          {
+            "r": "Round 11",
+            "p": 180,
+            "pos": 2
+          },
+          {
+            "r": "Round 12",
+            "p": 120,
+            "pos": 5
+          }
+        ],
+        "rank": 5
       },
       {
         "name": "RoundNzt",
@@ -15924,7 +16086,7 @@
             "pos": 1
           }
         ],
-        "rank": 4
+        "rank": 6
       },
       {
         "name": "ZOMAN",
@@ -15980,144 +16142,58 @@
             "pos": 5
           }
         ],
-        "rank": 5
+        "rank": 7
       },
       {
-        "name": "Quickracer10",
-        "points": 900,
-        "points_all": 900,
-        "rounds": 10,
-        "wins": 1,
+        "name": "Kernkob",
+        "points": 840,
+        "points_all": 840,
+        "rounds": 6,
+        "wins": 2,
         "podiums": {
-          "gold": 1,
-          "silver": 1,
-          "bronze": 1
+          "gold": 2,
+          "silver": 2,
+          "bronze": 0
         },
-        "top5": 5,
-        "avg_pts": 90.0,
-        "avg_pos": 10.2,
+        "top5": 4,
+        "avg_pts": 140.0,
+        "avg_pos": 6.8,
         "best_single": 200,
         "best_pos": 1,
         "dropped": 0,
         "history": [
           {
             "r": "Round 1",
-            "p": 0,
-            "pos": 25
-          },
-          {
-            "r": "Round 2",
-            "p": 0,
-            "pos": 18
-          },
-          {
-            "r": "Round 3",
-            "p": 140,
-            "pos": 4
-          },
-          {
-            "r": "Round 4",
-            "p": 120,
-            "pos": 5
+            "p": 200,
+            "pos": 1
           },
           {
             "r": "Round 5",
-            "p": 160,
-            "pos": 3
-          },
-          {
-            "r": "Round 6",
-            "p": 0,
-            "pos": 27
-          },
-          {
-            "r": "Round 7",
-            "p": 40,
-            "pos": 9
-          },
-          {
-            "r": "Round 8",
-            "p": 60,
-            "pos": 8
+            "p": 180,
+            "pos": 2
           },
           {
             "r": "Round 9",
-            "p": 200,
-            "pos": 1
+            "p": 180,
+            "pos": 2
           },
           {
             "r": "Round 10",
-            "p": 180,
-            "pos": 2
-          }
-        ],
-        "rank": 6
-      },
-      {
-        "name": "Lexer",
-        "points": 840,
-        "points_all": 840,
-        "rounds": 9,
-        "wins": 1,
-        "podiums": {
-          "gold": 1,
-          "silver": 1,
-          "bronze": 0
-        },
-        "top5": 2,
-        "avg_pts": 93.3,
-        "avg_pos": 6.6,
-        "best_single": 200,
-        "best_pos": 1,
-        "dropped": 0,
-        "history": [
-          {
-            "r": "Round 1",
-            "p": 20,
-            "pos": 10
-          },
-          {
-            "r": "Round 2",
-            "p": 60,
-            "pos": 8
-          },
-          {
-            "r": "Round 3",
-            "p": 200,
-            "pos": 1
-          },
-          {
-            "r": "Round 4",
             "p": 0,
-            "pos": 13
+            "pos": 28
           },
           {
-            "r": "Round 5",
-            "p": 100,
-            "pos": 6
-          },
-          {
-            "r": "Round 6",
+            "r": "Round 11",
             "p": 80,
             "pos": 7
           },
           {
-            "r": "Round 8",
-            "p": 100,
-            "pos": 6
-          },
-          {
-            "r": "Round 10",
-            "p": 100,
-            "pos": 6
-          },
-          {
-            "r": "Round 11",
-            "p": 180,
-            "pos": 2
+            "r": "Round 12",
+            "p": 200,
+            "pos": 1
           }
         ],
-        "rank": 7
+        "rank": 8
       },
       {
         "name": "Minkus",
@@ -16186,52 +16262,6 @@
             "r": "Round 11",
             "p": 60,
             "pos": 8
-          }
-        ],
-        "rank": 8
-      },
-      {
-        "name": "Kernkob",
-        "points": 640,
-        "points_all": 640,
-        "rounds": 5,
-        "wins": 1,
-        "podiums": {
-          "gold": 1,
-          "silver": 2,
-          "bronze": 0
-        },
-        "top5": 3,
-        "avg_pts": 128.0,
-        "avg_pos": 8.0,
-        "best_single": 200,
-        "best_pos": 1,
-        "dropped": 0,
-        "history": [
-          {
-            "r": "Round 1",
-            "p": 200,
-            "pos": 1
-          },
-          {
-            "r": "Round 5",
-            "p": 180,
-            "pos": 2
-          },
-          {
-            "r": "Round 9",
-            "p": 180,
-            "pos": 2
-          },
-          {
-            "r": "Round 10",
-            "p": 0,
-            "pos": 28
-          },
-          {
-            "r": "Round 11",
-            "p": 80,
-            "pos": 7
           }
         ],
         "rank": 9
@@ -16378,7 +16408,7 @@
         "name": "icRS",
         "points": 300,
         "points_all": 300,
-        "rounds": 7,
+        "rounds": 8,
         "wins": 0,
         "podiums": {
           "gold": 0,
@@ -16386,8 +16416,8 @@
           "bronze": 0
         },
         "top5": 0,
-        "avg_pts": 42.9,
-        "avg_pos": 12.3,
+        "avg_pts": 37.5,
+        "avg_pos": 12.5,
         "best_single": 100,
         "best_pos": 6,
         "dropped": 0,
@@ -16426,6 +16456,11 @@
             "r": "Round 11",
             "p": 40,
             "pos": 9
+          },
+          {
+            "r": "Round 12",
+            "p": 0,
+            "pos": 14
           }
         ],
         "rank": 13
@@ -16470,7 +16505,7 @@
         "name": "Azalea",
         "points": 220,
         "points_all": 220,
-        "rounds": 3,
+        "rounds": 4,
         "wins": 0,
         "podiums": {
           "gold": 0,
@@ -16478,8 +16513,8 @@
           "bronze": 0
         },
         "top5": 1,
-        "avg_pts": 73.3,
-        "avg_pos": 8.7,
+        "avg_pts": 55.0,
+        "avg_pos": 12.5,
         "best_single": 140,
         "best_pos": 4,
         "dropped": 0,
@@ -16498,6 +16533,11 @@
             "r": "Round 11",
             "p": 0,
             "pos": 15
+          },
+          {
+            "r": "Round 12",
+            "p": 0,
+            "pos": 24
           }
         ],
         "rank": 15
@@ -16718,6 +16758,67 @@
         "rank": 20
       },
       {
+        "name": "brrryy",
+        "points": 180,
+        "points_all": 180,
+        "rounds": 8,
+        "wins": 0,
+        "podiums": {
+          "gold": 0,
+          "silver": 0,
+          "bronze": 0
+        },
+        "top5": 1,
+        "avg_pts": 22.5,
+        "avg_pos": 13.5,
+        "best_single": 140,
+        "best_pos": 4,
+        "dropped": 0,
+        "history": [
+          {
+            "r": "Round 1",
+            "p": 40,
+            "pos": 9
+          },
+          {
+            "r": "Round 3",
+            "p": 0,
+            "pos": 18
+          },
+          {
+            "r": "Round 5",
+            "p": 0,
+            "pos": 13
+          },
+          {
+            "r": "Round 6",
+            "p": 0,
+            "pos": 13
+          },
+          {
+            "r": "Round 7",
+            "p": 0,
+            "pos": 18
+          },
+          {
+            "r": "Round 10",
+            "p": 0,
+            "pos": 11
+          },
+          {
+            "r": "Round 11",
+            "p": 0,
+            "pos": 22
+          },
+          {
+            "r": "Round 12",
+            "p": 140,
+            "pos": 4
+          }
+        ],
+        "rank": 21
+      },
+      {
         "name": "Gimpel",
         "points": 180,
         "points_all": 180,
@@ -16786,7 +16887,7 @@
             "pos": 12
           }
         ],
-        "rank": 21
+        "rank": 22
       },
       {
         "name": "B_ES",
@@ -16817,7 +16918,7 @@
             "pos": 3
           }
         ],
-        "rank": 22
+        "rank": 23
       },
       {
         "name": "LKat",
@@ -16878,7 +16979,7 @@
             "pos": 28
           }
         ],
-        "rank": 23
+        "rank": 24
       },
       {
         "name": "gilgool",
@@ -16929,7 +17030,109 @@
             "pos": 27
           }
         ],
-        "rank": 24
+        "rank": 25
+      },
+      {
+        "name": "DeiRex",
+        "points": 100,
+        "points_all": 100,
+        "rounds": 5,
+        "wins": 0,
+        "podiums": {
+          "gold": 0,
+          "silver": 0,
+          "bronze": 0
+        },
+        "top5": 0,
+        "avg_pts": 20.0,
+        "avg_pos": 17.2,
+        "best_single": 80,
+        "best_pos": 7,
+        "dropped": 0,
+        "history": [
+          {
+            "r": "Round 2",
+            "p": 0,
+            "pos": 19
+          },
+          {
+            "r": "Round 3",
+            "p": 0,
+            "pos": 26
+          },
+          {
+            "r": "Round 5",
+            "p": 20,
+            "pos": 10
+          },
+          {
+            "r": "Round 11",
+            "p": 0,
+            "pos": 24
+          },
+          {
+            "r": "Round 12",
+            "p": 80,
+            "pos": 7
+          }
+        ],
+        "rank": 26
+      },
+      {
+        "name": "K410K3N",
+        "points": 100,
+        "points_all": 100,
+        "rounds": 7,
+        "wins": 0,
+        "podiums": {
+          "gold": 0,
+          "silver": 0,
+          "bronze": 0
+        },
+        "top5": 0,
+        "avg_pts": 14.3,
+        "avg_pos": 17.6,
+        "best_single": 60,
+        "best_pos": 8,
+        "dropped": 0,
+        "history": [
+          {
+            "r": "Round 2",
+            "p": 0,
+            "pos": 16
+          },
+          {
+            "r": "Round 3",
+            "p": 40,
+            "pos": 9
+          },
+          {
+            "r": "Round 5",
+            "p": 0,
+            "pos": 17
+          },
+          {
+            "r": "Round 6",
+            "p": 0,
+            "pos": 27
+          },
+          {
+            "r": "Round 7",
+            "p": 0,
+            "pos": 31
+          },
+          {
+            "r": "Round 10",
+            "p": 0,
+            "pos": 15
+          },
+          {
+            "r": "Round 12",
+            "p": 60,
+            "pos": 8
+          }
+        ],
+        "rank": 27
       },
       {
         "name": "Victor",
@@ -17000,7 +17203,7 @@
             "pos": 16
           }
         ],
-        "rank": 25
+        "rank": 28
       },
       {
         "name": "St Nicholas",
@@ -17031,7 +17234,7 @@
             "pos": 8
           }
         ],
-        "rank": 26
+        "rank": 29
       },
       {
         "name": "PlusMicron",
@@ -17087,7 +17290,7 @@
             "pos": 33
           }
         ],
-        "rank": 27
+        "rank": 30
       },
       {
         "name": "[EEN] Hang Chang-Pang",
@@ -17118,7 +17321,7 @@
             "pos": 9
           }
         ],
-        "rank": 28
+        "rank": 31
       },
       {
         "name": "rtube",
@@ -17149,7 +17352,7 @@
             "pos": 9
           }
         ],
-        "rank": 29
+        "rank": 32
       },
       {
         "name": "wunderBarr",
@@ -17185,13 +17388,13 @@
             "pos": 13
           }
         ],
-        "rank": 30
+        "rank": 33
       },
       {
-        "name": "K410K3N",
+        "name": "Six",
         "points": 40,
         "points_all": 40,
-        "rounds": 6,
+        "rounds": 9,
         "wins": 0,
         "podiums": {
           "gold": 0,
@@ -17199,173 +17402,65 @@
           "bronze": 0
         },
         "top5": 0,
-        "avg_pts": 6.7,
-        "avg_pos": 19.2,
-        "best_single": 40,
-        "best_pos": 9,
-        "dropped": 0,
-        "history": [
-          {
-            "r": "Round 2",
-            "p": 0,
-            "pos": 16
-          },
-          {
-            "r": "Round 3",
-            "p": 40,
-            "pos": 9
-          },
-          {
-            "r": "Round 5",
-            "p": 0,
-            "pos": 17
-          },
-          {
-            "r": "Round 6",
-            "p": 0,
-            "pos": 27
-          },
-          {
-            "r": "Round 7",
-            "p": 0,
-            "pos": 31
-          },
-          {
-            "r": "Round 10",
-            "p": 0,
-            "pos": 15
-          }
-        ],
-        "rank": 31
-      },
-      {
-        "name": "brrryy",
-        "points": 40,
-        "points_all": 40,
-        "rounds": 7,
-        "wins": 0,
-        "podiums": {
-          "gold": 0,
-          "silver": 0,
-          "bronze": 0
-        },
-        "top5": 0,
-        "avg_pts": 5.7,
-        "avg_pos": 14.9,
+        "avg_pts": 4.4,
+        "avg_pos": 19.9,
         "best_single": 40,
         "best_pos": 9,
         "dropped": 0,
         "history": [
           {
             "r": "Round 1",
-            "p": 40,
-            "pos": 9
+            "p": 0,
+            "pos": 15
           },
           {
-            "r": "Round 3",
-            "p": 0,
-            "pos": 18
-          },
-          {
-            "r": "Round 5",
-            "p": 0,
-            "pos": 13
-          },
-          {
-            "r": "Round 6",
-            "p": 0,
-            "pos": 13
-          },
-          {
-            "r": "Round 7",
-            "p": 0,
-            "pos": 18
-          },
-          {
-            "r": "Round 10",
-            "p": 0,
-            "pos": 11
-          },
-          {
-            "r": "Round 11",
-            "p": 0,
-            "pos": 22
-          }
-        ],
-        "rank": 32
-      },
-      {
-        "name": "agix",
-        "points": 20,
-        "points_all": 20,
-        "rounds": 1,
-        "wins": 0,
-        "podiums": {
-          "gold": 0,
-          "silver": 0,
-          "bronze": 0
-        },
-        "top5": 0,
-        "avg_pts": 20.0,
-        "avg_pos": 10.0,
-        "best_single": 20,
-        "best_pos": 10,
-        "dropped": 0,
-        "history": [
-          {
-            "r": "Round 11",
-            "p": 20,
-            "pos": 10
-          }
-        ],
-        "rank": 33
-      },
-      {
-        "name": "DeiRex",
-        "points": 20,
-        "points_all": 20,
-        "rounds": 4,
-        "wins": 0,
-        "podiums": {
-          "gold": 0,
-          "silver": 0,
-          "bronze": 0
-        },
-        "top5": 0,
-        "avg_pts": 5.0,
-        "avg_pos": 19.8,
-        "best_single": 20,
-        "best_pos": 10,
-        "dropped": 0,
-        "history": [
-          {
-            "r": "Round 2",
+            "r": "Round 4",
             "p": 0,
             "pos": 19
           },
           {
-            "r": "Round 3",
+            "r": "Round 5",
             "p": 0,
-            "pos": 26
+            "pos": 24
           },
           {
-            "r": "Round 5",
-            "p": 20,
-            "pos": 10
+            "r": "Round 6",
+            "p": 0,
+            "pos": 14
+          },
+          {
+            "r": "Round 7",
+            "p": 0,
+            "pos": 38
+          },
+          {
+            "r": "Round 9",
+            "p": 0,
+            "pos": 16
+          },
+          {
+            "r": "Round 10",
+            "p": 0,
+            "pos": 19
           },
           {
             "r": "Round 11",
             "p": 0,
-            "pos": 24
+            "pos": 25
+          },
+          {
+            "r": "Round 12",
+            "p": 40,
+            "pos": 9
           }
         ],
         "rank": 34
       },
       {
         "name": "Matic_D",
-        "points": 20,
-        "points_all": 20,
-        "rounds": 11,
+        "points": 40,
+        "points_all": 40,
+        "rounds": 12,
         "wins": 0,
         "podiums": {
           "gold": 0,
@@ -17373,8 +17468,8 @@
           "bronze": 0
         },
         "top5": 0,
-        "avg_pts": 1.8,
-        "avg_pos": 18.7,
+        "avg_pts": 3.3,
+        "avg_pos": 18.0,
         "best_single": 20,
         "best_pos": 10,
         "dropped": 0,
@@ -17433,15 +17528,20 @@
             "r": "Round 11",
             "p": 0,
             "pos": 18
+          },
+          {
+            "r": "Round 12",
+            "p": 20,
+            "pos": 10
           }
         ],
         "rank": 35
       },
       {
-        "name": "Six",
-        "points": 0,
-        "points_all": 0,
-        "rounds": 8,
+        "name": "agix",
+        "points": 20,
+        "points_all": 20,
+        "rounds": 1,
         "wins": 0,
         "podiums": {
           "gold": 0,
@@ -17449,51 +17549,16 @@
           "bronze": 0
         },
         "top5": 0,
-        "avg_pts": 0.0,
-        "avg_pos": 21.2,
-        "best_single": 0,
-        "best_pos": 14,
+        "avg_pts": 20.0,
+        "avg_pos": 10.0,
+        "best_single": 20,
+        "best_pos": 10,
         "dropped": 0,
         "history": [
           {
-            "r": "Round 1",
-            "p": 0,
-            "pos": 15
-          },
-          {
-            "r": "Round 4",
-            "p": 0,
-            "pos": 19
-          },
-          {
-            "r": "Round 5",
-            "p": 0,
-            "pos": 24
-          },
-          {
-            "r": "Round 6",
-            "p": 0,
-            "pos": 14
-          },
-          {
-            "r": "Round 7",
-            "p": 0,
-            "pos": 38
-          },
-          {
-            "r": "Round 9",
-            "p": 0,
-            "pos": 16
-          },
-          {
-            "r": "Round 10",
-            "p": 0,
-            "pos": 19
-          },
-          {
             "r": "Round 11",
-            "p": 0,
-            "pos": 25
+            "p": 20,
+            "pos": 10
           }
         ],
         "rank": 36
@@ -17502,7 +17567,7 @@
         "name": "aizpun",
         "points": 0,
         "points_all": 0,
-        "rounds": 9,
+        "rounds": 10,
         "wins": 0,
         "podiums": {
           "gold": 0,
@@ -17511,7 +17576,7 @@
         },
         "top5": 0,
         "avg_pts": 0.0,
-        "avg_pos": 17.8,
+        "avg_pos": 17.4,
         "best_single": 0,
         "best_pos": 14,
         "dropped": 0,
@@ -17560,6 +17625,11 @@
             "r": "Round 11",
             "p": 0,
             "pos": 19
+          },
+          {
+            "r": "Round 12",
+            "p": 0,
+            "pos": 14
           }
         ],
         "rank": 37
@@ -17620,7 +17690,7 @@
         "name": "Noxitu",
         "points": 0,
         "points_all": 0,
-        "rounds": 9,
+        "rounds": 10,
         "wins": 0,
         "podiums": {
           "gold": 0,
@@ -17629,7 +17699,7 @@
         },
         "top5": 0,
         "avg_pts": 0.0,
-        "avg_pos": 19.6,
+        "avg_pos": 19.7,
         "best_single": 0,
         "best_pos": 11,
         "dropped": 0,
@@ -17678,6 +17748,11 @@
             "r": "Round 11",
             "p": 0,
             "pos": 11
+          },
+          {
+            "r": "Round 12",
+            "p": 0,
+            "pos": 21
           }
         ],
         "rank": 40
@@ -17790,7 +17865,7 @@
         "name": "Shinikage221",
         "points": 0,
         "points_all": 0,
-        "rounds": 10,
+        "rounds": 11,
         "wins": 0,
         "podiums": {
           "gold": 0,
@@ -17799,9 +17874,9 @@
         },
         "top5": 0,
         "avg_pts": 0.0,
-        "avg_pos": 26.8,
+        "avg_pos": 26.3,
         "best_single": 0,
-        "best_pos": 22,
+        "best_pos": 21,
         "dropped": 0,
         "history": [
           {
@@ -17853,6 +17928,11 @@
             "r": "Round 11",
             "p": 0,
             "pos": 32
+          },
+          {
+            "r": "Round 12",
+            "p": 0,
+            "pos": 21
           }
         ],
         "rank": 45
@@ -18323,7 +18403,7 @@
         "name": "variableferret",
         "points": 0,
         "points_all": 0,
-        "rounds": 6,
+        "rounds": 7,
         "wins": 0,
         "podiums": {
           "gold": 0,
@@ -18332,9 +18412,9 @@
         },
         "top5": 0,
         "avg_pts": 0.0,
-        "avg_pos": 20.8,
+        "avg_pos": 19.6,
         "best_single": 0,
-        "best_pos": 16,
+        "best_pos": 12,
         "dropped": 0,
         "history": [
           {
@@ -18366,6 +18446,11 @@
             "r": "Round 10",
             "p": 0,
             "pos": 16
+          },
+          {
+            "r": "Round 12",
+            "p": 0,
+            "pos": 12
           }
         ],
         "rank": 58
@@ -18716,7 +18801,7 @@
         "name": "[bad]kkincaid97",
         "points": 0,
         "points_all": 0,
-        "rounds": 4,
+        "rounds": 5,
         "wins": 0,
         "podiums": {
           "gold": 0,
@@ -18725,9 +18810,9 @@
         },
         "top5": 0,
         "avg_pts": 0.0,
-        "avg_pos": 27.0,
+        "avg_pos": 25.4,
         "best_single": 0,
-        "best_pos": 23,
+        "best_pos": 19,
         "dropped": 0,
         "history": [
           {
@@ -18749,6 +18834,11 @@
             "r": "Round 9",
             "p": 0,
             "pos": 28
+          },
+          {
+            "r": "Round 12",
+            "p": 0,
+            "pos": 19
           }
         ],
         "rank": 71
@@ -18897,7 +18987,7 @@
         "name": "[MIB]Joe Beidl",
         "points": 0,
         "points_all": 0,
-        "rounds": 1,
+        "rounds": 2,
         "wins": 0,
         "podiums": {
           "gold": 0,
@@ -18906,15 +18996,20 @@
         },
         "top5": 0,
         "avg_pts": 0.0,
-        "avg_pos": 24.0,
+        "avg_pos": 21.0,
         "best_single": 0,
-        "best_pos": 24,
+        "best_pos": 18,
         "dropped": 0,
         "history": [
           {
             "r": "Round 6",
             "p": 0,
             "pos": 24
+          },
+          {
+            "r": "Round 12",
+            "p": 0,
+            "pos": 18
           }
         ],
         "rank": 77
@@ -18975,7 +19070,7 @@
         "name": "Hi Im Yolo",
         "points": 0,
         "points_all": 0,
-        "rounds": 3,
+        "rounds": 4,
         "wins": 0,
         "podiums": {
           "gold": 0,
@@ -18984,7 +19079,7 @@
         },
         "top5": 0,
         "avg_pts": 0.0,
-        "avg_pos": 18.3,
+        "avg_pos": 17.2,
         "best_single": 0,
         "best_pos": 13,
         "dropped": 0,
@@ -19003,6 +19098,11 @@
             "r": "Round 11",
             "p": 0,
             "pos": 21
+          },
+          {
+            "r": "Round 12",
+            "p": 0,
+            "pos": 14
           }
         ],
         "rank": 80
@@ -19037,7 +19137,7 @@
         "name": "ActuallyRuben",
         "points": 0,
         "points_all": 0,
-        "rounds": 3,
+        "rounds": 4,
         "wins": 0,
         "podiums": {
           "gold": 0,
@@ -19046,9 +19146,9 @@
         },
         "top5": 0,
         "avg_pts": 0.0,
-        "avg_pos": 29.0,
+        "avg_pos": 26.8,
         "best_single": 0,
-        "best_pos": 28,
+        "best_pos": 20,
         "dropped": 0,
         "history": [
           {
@@ -19065,6 +19165,11 @@
             "r": "Round 11",
             "p": 0,
             "pos": 29
+          },
+          {
+            "r": "Round 12",
+            "p": 0,
+            "pos": 20
           }
         ],
         "rank": 82
@@ -19317,7 +19422,7 @@
         "name": "DragonShadow84290",
         "points": 0,
         "points_all": 0,
-        "rounds": 2,
+        "rounds": 3,
         "wins": 0,
         "podiums": {
           "gold": 0,
@@ -19326,9 +19431,9 @@
         },
         "top5": 0,
         "avg_pts": 0.0,
-        "avg_pos": 33.5,
+        "avg_pos": 30.3,
         "best_single": 0,
-        "best_pos": 32,
+        "best_pos": 24,
         "dropped": 0,
         "history": [
           {
@@ -19340,6 +19445,11 @@
             "r": "Round 10",
             "p": 0,
             "pos": 35
+          },
+          {
+            "r": "Round 12",
+            "p": 0,
+            "pos": 24
           }
         ],
         "rank": 92
@@ -19743,7 +19853,7 @@
         "name": "lavnos",
         "points": 0,
         "points_all": 0,
-        "rounds": 1,
+        "rounds": 2,
         "wins": 0,
         "podiums": {
           "gold": 0,
@@ -19752,15 +19862,20 @@
         },
         "top5": 0,
         "avg_pts": 0.0,
-        "avg_pos": 35.0,
+        "avg_pos": 24.5,
         "best_single": 0,
-        "best_pos": 35,
+        "best_pos": 14,
         "dropped": 0,
         "history": [
           {
             "r": "Round 10",
             "p": 0,
             "pos": 35
+          },
+          {
+            "r": "Round 12",
+            "p": 0,
+            "pos": 14
           }
         ],
         "rank": 108
@@ -19792,7 +19907,7 @@
         "rank": 109
       },
       {
-        "name": "[T7]Heart",
+        "name": "Heart-TGV",
         "points": 0,
         "points_all": 0,
         "rounds": 1,
@@ -19972,14 +20087,158 @@
           }
         ],
         "rank": 116
+      },
+      {
+        "name": "Dartho Mas",
+        "points": 0,
+        "points_all": 0,
+        "rounds": 1,
+        "wins": 0,
+        "podiums": {
+          "gold": 0,
+          "silver": 0,
+          "bronze": 0
+        },
+        "top5": 0,
+        "avg_pts": 0.0,
+        "avg_pos": 13.0,
+        "best_single": 0,
+        "best_pos": 13,
+        "dropped": 0,
+        "history": [
+          {
+            "r": "Round 12",
+            "p": 0,
+            "pos": 13
+          }
+        ],
+        "rank": 117
+      },
+      {
+        "name": "Ethan",
+        "points": 0,
+        "points_all": 0,
+        "rounds": 1,
+        "wins": 0,
+        "podiums": {
+          "gold": 0,
+          "silver": 0,
+          "bronze": 0
+        },
+        "top5": 0,
+        "avg_pts": 0.0,
+        "avg_pos": 21.0,
+        "best_single": 0,
+        "best_pos": 21,
+        "dropped": 0,
+        "history": [
+          {
+            "r": "Round 12",
+            "p": 0,
+            "pos": 21
+          }
+        ],
+        "rank": 118
+      },
+      {
+        "name": "Geoloco",
+        "points": 0,
+        "points_all": 0,
+        "rounds": 1,
+        "wins": 0,
+        "podiums": {
+          "gold": 0,
+          "silver": 0,
+          "bronze": 0
+        },
+        "top5": 0,
+        "avg_pts": 0.0,
+        "avg_pos": 24.0,
+        "best_single": 0,
+        "best_pos": 24,
+        "dropped": 0,
+        "history": [
+          {
+            "r": "Round 12",
+            "p": 0,
+            "pos": 24
+          }
+        ],
+        "rank": 119
       }
     ],
     "championship": [
       {
+        "name": "justMaki",
+        "points": 70,
+        "points_all": 70,
+        "rounds": 9,
+        "wins": 2,
+        "podiums": {
+          "gold": 2,
+          "silver": 3,
+          "bronze": 1
+        },
+        "top5": 7,
+        "avg_pts": 7.8,
+        "avg_pos": 3.2,
+        "best_single": 10,
+        "best_pos": 1,
+        "dropped": 0,
+        "history": [
+          {
+            "r": "Round 1",
+            "p": 9,
+            "pos": 2
+          },
+          {
+            "r": "Round 3",
+            "p": 8,
+            "pos": 3
+          },
+          {
+            "r": "Round 4",
+            "p": 10,
+            "pos": 1
+          },
+          {
+            "r": "Round 6",
+            "p": 5,
+            "pos": 6
+          },
+          {
+            "r": "Round 7",
+            "p": 6,
+            "pos": 5
+          },
+          {
+            "r": "Round 8",
+            "p": 9,
+            "pos": 2
+          },
+          {
+            "r": "Round 9",
+            "p": 4,
+            "pos": 7
+          },
+          {
+            "r": "Round 11",
+            "p": 10,
+            "pos": 1
+          },
+          {
+            "r": "Round 12",
+            "p": 9,
+            "pos": 2
+          }
+        ],
+        "rank": 1
+      },
+      {
         "name": "JakeAdjacent",
         "points": 65,
         "points_all": 65,
-        "rounds": 11,
+        "rounds": 12,
         "wins": 2,
         "podiums": {
           "gold": 2,
@@ -19987,8 +20246,8 @@
           "bronze": 2
         },
         "top5": 7,
-        "avg_pts": 5.9,
-        "avg_pos": 5.4,
+        "avg_pts": 5.4,
+        "avg_pos": 5.8,
         "best_single": 10,
         "best_pos": 1,
         "dropped": 0,
@@ -20047,76 +20306,20 @@
             "r": "Round 11",
             "p": 7,
             "pos": 4
-          }
-        ],
-        "rank": 1
-      },
-      {
-        "name": "justMaki",
-        "points": 61,
-        "points_all": 61,
-        "rounds": 8,
-        "wins": 2,
-        "podiums": {
-          "gold": 2,
-          "silver": 2,
-          "bronze": 1
-        },
-        "top5": 6,
-        "avg_pts": 7.6,
-        "avg_pos": 3.4,
-        "best_single": 10,
-        "best_pos": 1,
-        "dropped": 0,
-        "history": [
-          {
-            "r": "Round 1",
-            "p": 9,
-            "pos": 2
           },
           {
-            "r": "Round 3",
-            "p": 8,
-            "pos": 3
-          },
-          {
-            "r": "Round 4",
-            "p": 10,
-            "pos": 1
-          },
-          {
-            "r": "Round 6",
-            "p": 5,
-            "pos": 6
-          },
-          {
-            "r": "Round 7",
-            "p": 6,
-            "pos": 5
-          },
-          {
-            "r": "Round 8",
-            "p": 9,
-            "pos": 2
-          },
-          {
-            "r": "Round 9",
-            "p": 4,
-            "pos": 7
-          },
-          {
-            "r": "Round 11",
-            "p": 10,
-            "pos": 1
+            "r": "Round 12",
+            "p": 0,
+            "pos": 11
           }
         ],
         "rank": 2
       },
       {
         "name": "Sterben",
-        "points": 50,
-        "points_all": 50,
-        "rounds": 10,
+        "points": 55,
+        "points_all": 55,
+        "rounds": 11,
         "wins": 0,
         "podiums": {
           "gold": 0,
@@ -20179,9 +20382,161 @@
             "r": "Round 11",
             "p": 8,
             "pos": 3
+          },
+          {
+            "r": "Round 12",
+            "p": 5,
+            "pos": 6
           }
         ],
         "rank": 3
+      },
+      {
+        "name": "Quickracer10",
+        "points": 53,
+        "points_all": 53,
+        "rounds": 11,
+        "wins": 1,
+        "podiums": {
+          "gold": 1,
+          "silver": 1,
+          "bronze": 2
+        },
+        "top5": 6,
+        "avg_pts": 4.8,
+        "avg_pos": 9.5,
+        "best_single": 10,
+        "best_pos": 1,
+        "dropped": 0,
+        "history": [
+          {
+            "r": "Round 1",
+            "p": 0,
+            "pos": 25
+          },
+          {
+            "r": "Round 2",
+            "p": 0,
+            "pos": 18
+          },
+          {
+            "r": "Round 3",
+            "p": 7,
+            "pos": 4
+          },
+          {
+            "r": "Round 4",
+            "p": 6,
+            "pos": 5
+          },
+          {
+            "r": "Round 5",
+            "p": 8,
+            "pos": 3
+          },
+          {
+            "r": "Round 6",
+            "p": 0,
+            "pos": 27
+          },
+          {
+            "r": "Round 7",
+            "p": 2,
+            "pos": 9
+          },
+          {
+            "r": "Round 8",
+            "p": 3,
+            "pos": 8
+          },
+          {
+            "r": "Round 9",
+            "p": 10,
+            "pos": 1
+          },
+          {
+            "r": "Round 10",
+            "p": 9,
+            "pos": 2
+          },
+          {
+            "r": "Round 12",
+            "p": 8,
+            "pos": 3
+          }
+        ],
+        "rank": 4
+      },
+      {
+        "name": "Lexer",
+        "points": 48,
+        "points_all": 48,
+        "rounds": 10,
+        "wins": 1,
+        "podiums": {
+          "gold": 1,
+          "silver": 1,
+          "bronze": 0
+        },
+        "top5": 3,
+        "avg_pts": 4.8,
+        "avg_pos": 6.4,
+        "best_single": 10,
+        "best_pos": 1,
+        "dropped": 0,
+        "history": [
+          {
+            "r": "Round 1",
+            "p": 1,
+            "pos": 10
+          },
+          {
+            "r": "Round 2",
+            "p": 3,
+            "pos": 8
+          },
+          {
+            "r": "Round 3",
+            "p": 10,
+            "pos": 1
+          },
+          {
+            "r": "Round 4",
+            "p": 0,
+            "pos": 13
+          },
+          {
+            "r": "Round 5",
+            "p": 5,
+            "pos": 6
+          },
+          {
+            "r": "Round 6",
+            "p": 4,
+            "pos": 7
+          },
+          {
+            "r": "Round 8",
+            "p": 5,
+            "pos": 6
+          },
+          {
+            "r": "Round 10",
+            "p": 5,
+            "pos": 6
+          },
+          {
+            "r": "Round 11",
+            "p": 9,
+            "pos": 2
+          },
+          {
+            "r": "Round 12",
+            "p": 6,
+            "pos": 5
+          }
+        ],
+        "rank": 5
       },
       {
         "name": "RoundNzt",
@@ -20232,7 +20587,7 @@
             "pos": 1
           }
         ],
-        "rank": 4
+        "rank": 6
       },
       {
         "name": "ZOMAN",
@@ -20288,144 +20643,58 @@
             "pos": 5
           }
         ],
-        "rank": 5
+        "rank": 7
       },
       {
-        "name": "Quickracer10",
-        "points": 45,
-        "points_all": 45,
-        "rounds": 10,
-        "wins": 1,
+        "name": "Kernkob",
+        "points": 42,
+        "points_all": 42,
+        "rounds": 6,
+        "wins": 2,
         "podiums": {
-          "gold": 1,
-          "silver": 1,
-          "bronze": 1
+          "gold": 2,
+          "silver": 2,
+          "bronze": 0
         },
-        "top5": 5,
-        "avg_pts": 4.5,
-        "avg_pos": 10.2,
+        "top5": 4,
+        "avg_pts": 7.0,
+        "avg_pos": 6.8,
         "best_single": 10,
         "best_pos": 1,
         "dropped": 0,
         "history": [
           {
             "r": "Round 1",
-            "p": 0,
-            "pos": 25
-          },
-          {
-            "r": "Round 2",
-            "p": 0,
-            "pos": 18
-          },
-          {
-            "r": "Round 3",
-            "p": 7,
-            "pos": 4
-          },
-          {
-            "r": "Round 4",
-            "p": 6,
-            "pos": 5
+            "p": 10,
+            "pos": 1
           },
           {
             "r": "Round 5",
-            "p": 8,
-            "pos": 3
-          },
-          {
-            "r": "Round 6",
-            "p": 0,
-            "pos": 27
-          },
-          {
-            "r": "Round 7",
-            "p": 2,
-            "pos": 9
-          },
-          {
-            "r": "Round 8",
-            "p": 3,
-            "pos": 8
+            "p": 9,
+            "pos": 2
           },
           {
             "r": "Round 9",
-            "p": 10,
-            "pos": 1
+            "p": 9,
+            "pos": 2
           },
           {
             "r": "Round 10",
-            "p": 9,
-            "pos": 2
-          }
-        ],
-        "rank": 6
-      },
-      {
-        "name": "Lexer",
-        "points": 42,
-        "points_all": 42,
-        "rounds": 9,
-        "wins": 1,
-        "podiums": {
-          "gold": 1,
-          "silver": 1,
-          "bronze": 0
-        },
-        "top5": 2,
-        "avg_pts": 4.7,
-        "avg_pos": 6.6,
-        "best_single": 10,
-        "best_pos": 1,
-        "dropped": 0,
-        "history": [
-          {
-            "r": "Round 1",
-            "p": 1,
-            "pos": 10
-          },
-          {
-            "r": "Round 2",
-            "p": 3,
-            "pos": 8
-          },
-          {
-            "r": "Round 3",
-            "p": 10,
-            "pos": 1
-          },
-          {
-            "r": "Round 4",
             "p": 0,
-            "pos": 13
+            "pos": 28
           },
           {
-            "r": "Round 5",
-            "p": 5,
-            "pos": 6
-          },
-          {
-            "r": "Round 6",
+            "r": "Round 11",
             "p": 4,
             "pos": 7
           },
           {
-            "r": "Round 8",
-            "p": 5,
-            "pos": 6
-          },
-          {
-            "r": "Round 10",
-            "p": 5,
-            "pos": 6
-          },
-          {
-            "r": "Round 11",
-            "p": 9,
-            "pos": 2
+            "r": "Round 12",
+            "p": 10,
+            "pos": 1
           }
         ],
-        "rank": 7
+        "rank": 8
       },
       {
         "name": "Minkus",
@@ -20494,52 +20763,6 @@
             "r": "Round 11",
             "p": 3,
             "pos": 8
-          }
-        ],
-        "rank": 8
-      },
-      {
-        "name": "Kernkob",
-        "points": 32,
-        "points_all": 32,
-        "rounds": 5,
-        "wins": 1,
-        "podiums": {
-          "gold": 1,
-          "silver": 2,
-          "bronze": 0
-        },
-        "top5": 3,
-        "avg_pts": 6.4,
-        "avg_pos": 8.0,
-        "best_single": 10,
-        "best_pos": 1,
-        "dropped": 0,
-        "history": [
-          {
-            "r": "Round 1",
-            "p": 10,
-            "pos": 1
-          },
-          {
-            "r": "Round 5",
-            "p": 9,
-            "pos": 2
-          },
-          {
-            "r": "Round 9",
-            "p": 9,
-            "pos": 2
-          },
-          {
-            "r": "Round 10",
-            "p": 0,
-            "pos": 28
-          },
-          {
-            "r": "Round 11",
-            "p": 4,
-            "pos": 7
           }
         ],
         "rank": 9
@@ -20686,7 +20909,7 @@
         "name": "icRS",
         "points": 15,
         "points_all": 15,
-        "rounds": 7,
+        "rounds": 8,
         "wins": 0,
         "podiums": {
           "gold": 0,
@@ -20694,8 +20917,8 @@
           "bronze": 0
         },
         "top5": 0,
-        "avg_pts": 2.1,
-        "avg_pos": 12.3,
+        "avg_pts": 1.9,
+        "avg_pos": 12.5,
         "best_single": 5,
         "best_pos": 6,
         "dropped": 0,
@@ -20734,6 +20957,11 @@
             "r": "Round 11",
             "p": 2,
             "pos": 9
+          },
+          {
+            "r": "Round 12",
+            "p": 0,
+            "pos": 14
           }
         ],
         "rank": 13
@@ -20778,7 +21006,7 @@
         "name": "Azalea",
         "points": 11,
         "points_all": 11,
-        "rounds": 3,
+        "rounds": 4,
         "wins": 0,
         "podiums": {
           "gold": 0,
@@ -20786,8 +21014,8 @@
           "bronze": 0
         },
         "top5": 1,
-        "avg_pts": 3.7,
-        "avg_pos": 8.7,
+        "avg_pts": 2.8,
+        "avg_pos": 12.5,
         "best_single": 7,
         "best_pos": 4,
         "dropped": 0,
@@ -20806,6 +21034,11 @@
             "r": "Round 11",
             "p": 0,
             "pos": 15
+          },
+          {
+            "r": "Round 12",
+            "p": 0,
+            "pos": 24
           }
         ],
         "rank": 15
@@ -21026,6 +21259,67 @@
         "rank": 20
       },
       {
+        "name": "brrryy",
+        "points": 9,
+        "points_all": 9,
+        "rounds": 8,
+        "wins": 0,
+        "podiums": {
+          "gold": 0,
+          "silver": 0,
+          "bronze": 0
+        },
+        "top5": 1,
+        "avg_pts": 1.1,
+        "avg_pos": 13.5,
+        "best_single": 7,
+        "best_pos": 4,
+        "dropped": 0,
+        "history": [
+          {
+            "r": "Round 1",
+            "p": 2,
+            "pos": 9
+          },
+          {
+            "r": "Round 3",
+            "p": 0,
+            "pos": 18
+          },
+          {
+            "r": "Round 5",
+            "p": 0,
+            "pos": 13
+          },
+          {
+            "r": "Round 6",
+            "p": 0,
+            "pos": 13
+          },
+          {
+            "r": "Round 7",
+            "p": 0,
+            "pos": 18
+          },
+          {
+            "r": "Round 10",
+            "p": 0,
+            "pos": 11
+          },
+          {
+            "r": "Round 11",
+            "p": 0,
+            "pos": 22
+          },
+          {
+            "r": "Round 12",
+            "p": 7,
+            "pos": 4
+          }
+        ],
+        "rank": 21
+      },
+      {
         "name": "Gimpel",
         "points": 9,
         "points_all": 9,
@@ -21094,7 +21388,7 @@
             "pos": 12
           }
         ],
-        "rank": 21
+        "rank": 22
       },
       {
         "name": "B_ES",
@@ -21125,7 +21419,7 @@
             "pos": 3
           }
         ],
-        "rank": 22
+        "rank": 23
       },
       {
         "name": "LKat",
@@ -21186,7 +21480,7 @@
             "pos": 28
           }
         ],
-        "rank": 23
+        "rank": 24
       },
       {
         "name": "gilgool",
@@ -21237,7 +21531,109 @@
             "pos": 27
           }
         ],
-        "rank": 24
+        "rank": 25
+      },
+      {
+        "name": "DeiRex",
+        "points": 5,
+        "points_all": 5,
+        "rounds": 5,
+        "wins": 0,
+        "podiums": {
+          "gold": 0,
+          "silver": 0,
+          "bronze": 0
+        },
+        "top5": 0,
+        "avg_pts": 1.0,
+        "avg_pos": 17.2,
+        "best_single": 4,
+        "best_pos": 7,
+        "dropped": 0,
+        "history": [
+          {
+            "r": "Round 2",
+            "p": 0,
+            "pos": 19
+          },
+          {
+            "r": "Round 3",
+            "p": 0,
+            "pos": 26
+          },
+          {
+            "r": "Round 5",
+            "p": 1,
+            "pos": 10
+          },
+          {
+            "r": "Round 11",
+            "p": 0,
+            "pos": 24
+          },
+          {
+            "r": "Round 12",
+            "p": 4,
+            "pos": 7
+          }
+        ],
+        "rank": 26
+      },
+      {
+        "name": "K410K3N",
+        "points": 5,
+        "points_all": 5,
+        "rounds": 7,
+        "wins": 0,
+        "podiums": {
+          "gold": 0,
+          "silver": 0,
+          "bronze": 0
+        },
+        "top5": 0,
+        "avg_pts": 0.7,
+        "avg_pos": 17.6,
+        "best_single": 3,
+        "best_pos": 8,
+        "dropped": 0,
+        "history": [
+          {
+            "r": "Round 2",
+            "p": 0,
+            "pos": 16
+          },
+          {
+            "r": "Round 3",
+            "p": 2,
+            "pos": 9
+          },
+          {
+            "r": "Round 5",
+            "p": 0,
+            "pos": 17
+          },
+          {
+            "r": "Round 6",
+            "p": 0,
+            "pos": 27
+          },
+          {
+            "r": "Round 7",
+            "p": 0,
+            "pos": 31
+          },
+          {
+            "r": "Round 10",
+            "p": 0,
+            "pos": 15
+          },
+          {
+            "r": "Round 12",
+            "p": 3,
+            "pos": 8
+          }
+        ],
+        "rank": 27
       },
       {
         "name": "Victor",
@@ -21308,7 +21704,7 @@
             "pos": 16
           }
         ],
-        "rank": 25
+        "rank": 28
       },
       {
         "name": "St Nicholas",
@@ -21339,7 +21735,7 @@
             "pos": 8
           }
         ],
-        "rank": 26
+        "rank": 29
       },
       {
         "name": "PlusMicron",
@@ -21395,7 +21791,7 @@
             "pos": 33
           }
         ],
-        "rank": 27
+        "rank": 30
       },
       {
         "name": "[EEN] Hang Chang-Pang",
@@ -21426,7 +21822,7 @@
             "pos": 9
           }
         ],
-        "rank": 28
+        "rank": 31
       },
       {
         "name": "rtube",
@@ -21457,7 +21853,7 @@
             "pos": 9
           }
         ],
-        "rank": 29
+        "rank": 32
       },
       {
         "name": "wunderBarr",
@@ -21493,146 +21889,13 @@
             "pos": 13
           }
         ],
-        "rank": 30
-      },
-      {
-        "name": "brrryy",
-        "points": 2,
-        "points_all": 2,
-        "rounds": 7,
-        "wins": 0,
-        "podiums": {
-          "gold": 0,
-          "silver": 0,
-          "bronze": 0
-        },
-        "top5": 0,
-        "avg_pts": 0.3,
-        "avg_pos": 14.9,
-        "best_single": 2,
-        "best_pos": 9,
-        "dropped": 0,
-        "history": [
-          {
-            "r": "Round 1",
-            "p": 2,
-            "pos": 9
-          },
-          {
-            "r": "Round 3",
-            "p": 0,
-            "pos": 18
-          },
-          {
-            "r": "Round 5",
-            "p": 0,
-            "pos": 13
-          },
-          {
-            "r": "Round 6",
-            "p": 0,
-            "pos": 13
-          },
-          {
-            "r": "Round 7",
-            "p": 0,
-            "pos": 18
-          },
-          {
-            "r": "Round 10",
-            "p": 0,
-            "pos": 11
-          },
-          {
-            "r": "Round 11",
-            "p": 0,
-            "pos": 22
-          }
-        ],
-        "rank": 31
-      },
-      {
-        "name": "K410K3N",
-        "points": 2,
-        "points_all": 2,
-        "rounds": 6,
-        "wins": 0,
-        "podiums": {
-          "gold": 0,
-          "silver": 0,
-          "bronze": 0
-        },
-        "top5": 0,
-        "avg_pts": 0.3,
-        "avg_pos": 19.2,
-        "best_single": 2,
-        "best_pos": 9,
-        "dropped": 0,
-        "history": [
-          {
-            "r": "Round 2",
-            "p": 0,
-            "pos": 16
-          },
-          {
-            "r": "Round 3",
-            "p": 2,
-            "pos": 9
-          },
-          {
-            "r": "Round 5",
-            "p": 0,
-            "pos": 17
-          },
-          {
-            "r": "Round 6",
-            "p": 0,
-            "pos": 27
-          },
-          {
-            "r": "Round 7",
-            "p": 0,
-            "pos": 31
-          },
-          {
-            "r": "Round 10",
-            "p": 0,
-            "pos": 15
-          }
-        ],
-        "rank": 32
-      },
-      {
-        "name": "agix",
-        "points": 1,
-        "points_all": 1,
-        "rounds": 1,
-        "wins": 0,
-        "podiums": {
-          "gold": 0,
-          "silver": 0,
-          "bronze": 0
-        },
-        "top5": 0,
-        "avg_pts": 1.0,
-        "avg_pos": 10.0,
-        "best_single": 1,
-        "best_pos": 10,
-        "dropped": 0,
-        "history": [
-          {
-            "r": "Round 11",
-            "p": 1,
-            "pos": 10
-          }
-        ],
         "rank": 33
       },
       {
-        "name": "DeiRex",
-        "points": 1,
-        "points_all": 1,
-        "rounds": 4,
+        "name": "Six",
+        "points": 2,
+        "points_all": 2,
+        "rounds": 9,
         "wins": 0,
         "podiums": {
           "gold": 0,
@@ -21641,39 +21904,64 @@
         },
         "top5": 0,
         "avg_pts": 0.2,
-        "avg_pos": 19.8,
-        "best_single": 1,
-        "best_pos": 10,
+        "avg_pos": 19.9,
+        "best_single": 2,
+        "best_pos": 9,
         "dropped": 0,
         "history": [
           {
-            "r": "Round 2",
+            "r": "Round 1",
+            "p": 0,
+            "pos": 15
+          },
+          {
+            "r": "Round 4",
             "p": 0,
             "pos": 19
           },
           {
-            "r": "Round 3",
+            "r": "Round 5",
             "p": 0,
-            "pos": 26
+            "pos": 24
           },
           {
-            "r": "Round 5",
-            "p": 1,
-            "pos": 10
+            "r": "Round 6",
+            "p": 0,
+            "pos": 14
+          },
+          {
+            "r": "Round 7",
+            "p": 0,
+            "pos": 38
+          },
+          {
+            "r": "Round 9",
+            "p": 0,
+            "pos": 16
+          },
+          {
+            "r": "Round 10",
+            "p": 0,
+            "pos": 19
           },
           {
             "r": "Round 11",
             "p": 0,
-            "pos": 24
+            "pos": 25
+          },
+          {
+            "r": "Round 12",
+            "p": 2,
+            "pos": 9
           }
         ],
         "rank": 34
       },
       {
         "name": "Matic_D",
-        "points": 1,
-        "points_all": 1,
-        "rounds": 11,
+        "points": 2,
+        "points_all": 2,
+        "rounds": 12,
         "wins": 0,
         "podiums": {
           "gold": 0,
@@ -21681,8 +21969,8 @@
           "bronze": 0
         },
         "top5": 0,
-        "avg_pts": 0.1,
-        "avg_pos": 18.7,
+        "avg_pts": 0.2,
+        "avg_pos": 18.0,
         "best_single": 1,
         "best_pos": 10,
         "dropped": 0,
@@ -21741,15 +22029,20 @@
             "r": "Round 11",
             "p": 0,
             "pos": 18
+          },
+          {
+            "r": "Round 12",
+            "p": 1,
+            "pos": 10
           }
         ],
         "rank": 35
       },
       {
-        "name": "Six",
-        "points": 0,
-        "points_all": 0,
-        "rounds": 8,
+        "name": "agix",
+        "points": 1,
+        "points_all": 1,
+        "rounds": 1,
         "wins": 0,
         "podiums": {
           "gold": 0,
@@ -21757,51 +22050,16 @@
           "bronze": 0
         },
         "top5": 0,
-        "avg_pts": 0.0,
-        "avg_pos": 21.2,
-        "best_single": 0,
-        "best_pos": 14,
+        "avg_pts": 1.0,
+        "avg_pos": 10.0,
+        "best_single": 1,
+        "best_pos": 10,
         "dropped": 0,
         "history": [
           {
-            "r": "Round 1",
-            "p": 0,
-            "pos": 15
-          },
-          {
-            "r": "Round 4",
-            "p": 0,
-            "pos": 19
-          },
-          {
-            "r": "Round 5",
-            "p": 0,
-            "pos": 24
-          },
-          {
-            "r": "Round 6",
-            "p": 0,
-            "pos": 14
-          },
-          {
-            "r": "Round 7",
-            "p": 0,
-            "pos": 38
-          },
-          {
-            "r": "Round 9",
-            "p": 0,
-            "pos": 16
-          },
-          {
-            "r": "Round 10",
-            "p": 0,
-            "pos": 19
-          },
-          {
             "r": "Round 11",
-            "p": 0,
-            "pos": 25
+            "p": 1,
+            "pos": 10
           }
         ],
         "rank": 36
@@ -21810,7 +22068,7 @@
         "name": "aizpun",
         "points": 0,
         "points_all": 0,
-        "rounds": 9,
+        "rounds": 10,
         "wins": 0,
         "podiums": {
           "gold": 0,
@@ -21819,7 +22077,7 @@
         },
         "top5": 0,
         "avg_pts": 0.0,
-        "avg_pos": 17.8,
+        "avg_pos": 17.4,
         "best_single": 0,
         "best_pos": 14,
         "dropped": 0,
@@ -21868,6 +22126,11 @@
             "r": "Round 11",
             "p": 0,
             "pos": 19
+          },
+          {
+            "r": "Round 12",
+            "p": 0,
+            "pos": 14
           }
         ],
         "rank": 37
@@ -21928,7 +22191,7 @@
         "name": "Noxitu",
         "points": 0,
         "points_all": 0,
-        "rounds": 9,
+        "rounds": 10,
         "wins": 0,
         "podiums": {
           "gold": 0,
@@ -21937,7 +22200,7 @@
         },
         "top5": 0,
         "avg_pts": 0.0,
-        "avg_pos": 19.6,
+        "avg_pos": 19.7,
         "best_single": 0,
         "best_pos": 11,
         "dropped": 0,
@@ -21986,6 +22249,11 @@
             "r": "Round 11",
             "p": 0,
             "pos": 11
+          },
+          {
+            "r": "Round 12",
+            "p": 0,
+            "pos": 21
           }
         ],
         "rank": 40
@@ -22098,7 +22366,7 @@
         "name": "Shinikage221",
         "points": 0,
         "points_all": 0,
-        "rounds": 10,
+        "rounds": 11,
         "wins": 0,
         "podiums": {
           "gold": 0,
@@ -22107,9 +22375,9 @@
         },
         "top5": 0,
         "avg_pts": 0.0,
-        "avg_pos": 26.8,
+        "avg_pos": 26.3,
         "best_single": 0,
-        "best_pos": 22,
+        "best_pos": 21,
         "dropped": 0,
         "history": [
           {
@@ -22161,6 +22429,11 @@
             "r": "Round 11",
             "p": 0,
             "pos": 32
+          },
+          {
+            "r": "Round 12",
+            "p": 0,
+            "pos": 21
           }
         ],
         "rank": 45
@@ -22631,7 +22904,7 @@
         "name": "variableferret",
         "points": 0,
         "points_all": 0,
-        "rounds": 6,
+        "rounds": 7,
         "wins": 0,
         "podiums": {
           "gold": 0,
@@ -22640,9 +22913,9 @@
         },
         "top5": 0,
         "avg_pts": 0.0,
-        "avg_pos": 20.8,
+        "avg_pos": 19.6,
         "best_single": 0,
-        "best_pos": 16,
+        "best_pos": 12,
         "dropped": 0,
         "history": [
           {
@@ -22674,6 +22947,11 @@
             "r": "Round 10",
             "p": 0,
             "pos": 16
+          },
+          {
+            "r": "Round 12",
+            "p": 0,
+            "pos": 12
           }
         ],
         "rank": 58
@@ -23024,7 +23302,7 @@
         "name": "[bad]kkincaid97",
         "points": 0,
         "points_all": 0,
-        "rounds": 4,
+        "rounds": 5,
         "wins": 0,
         "podiums": {
           "gold": 0,
@@ -23033,9 +23311,9 @@
         },
         "top5": 0,
         "avg_pts": 0.0,
-        "avg_pos": 27.0,
+        "avg_pos": 25.4,
         "best_single": 0,
-        "best_pos": 23,
+        "best_pos": 19,
         "dropped": 0,
         "history": [
           {
@@ -23057,6 +23335,11 @@
             "r": "Round 9",
             "p": 0,
             "pos": 28
+          },
+          {
+            "r": "Round 12",
+            "p": 0,
+            "pos": 19
           }
         ],
         "rank": 71
@@ -23205,7 +23488,7 @@
         "name": "[MIB]Joe Beidl",
         "points": 0,
         "points_all": 0,
-        "rounds": 1,
+        "rounds": 2,
         "wins": 0,
         "podiums": {
           "gold": 0,
@@ -23214,15 +23497,20 @@
         },
         "top5": 0,
         "avg_pts": 0.0,
-        "avg_pos": 24.0,
+        "avg_pos": 21.0,
         "best_single": 0,
-        "best_pos": 24,
+        "best_pos": 18,
         "dropped": 0,
         "history": [
           {
             "r": "Round 6",
             "p": 0,
             "pos": 24
+          },
+          {
+            "r": "Round 12",
+            "p": 0,
+            "pos": 18
           }
         ],
         "rank": 77
@@ -23283,7 +23571,7 @@
         "name": "Hi Im Yolo",
         "points": 0,
         "points_all": 0,
-        "rounds": 3,
+        "rounds": 4,
         "wins": 0,
         "podiums": {
           "gold": 0,
@@ -23292,7 +23580,7 @@
         },
         "top5": 0,
         "avg_pts": 0.0,
-        "avg_pos": 18.3,
+        "avg_pos": 17.2,
         "best_single": 0,
         "best_pos": 13,
         "dropped": 0,
@@ -23311,6 +23599,11 @@
             "r": "Round 11",
             "p": 0,
             "pos": 21
+          },
+          {
+            "r": "Round 12",
+            "p": 0,
+            "pos": 14
           }
         ],
         "rank": 80
@@ -23345,7 +23638,7 @@
         "name": "ActuallyRuben",
         "points": 0,
         "points_all": 0,
-        "rounds": 3,
+        "rounds": 4,
         "wins": 0,
         "podiums": {
           "gold": 0,
@@ -23354,9 +23647,9 @@
         },
         "top5": 0,
         "avg_pts": 0.0,
-        "avg_pos": 29.0,
+        "avg_pos": 26.8,
         "best_single": 0,
-        "best_pos": 28,
+        "best_pos": 20,
         "dropped": 0,
         "history": [
           {
@@ -23373,6 +23666,11 @@
             "r": "Round 11",
             "p": 0,
             "pos": 29
+          },
+          {
+            "r": "Round 12",
+            "p": 0,
+            "pos": 20
           }
         ],
         "rank": 82
@@ -23625,7 +23923,7 @@
         "name": "DragonShadow84290",
         "points": 0,
         "points_all": 0,
-        "rounds": 2,
+        "rounds": 3,
         "wins": 0,
         "podiums": {
           "gold": 0,
@@ -23634,9 +23932,9 @@
         },
         "top5": 0,
         "avg_pts": 0.0,
-        "avg_pos": 33.5,
+        "avg_pos": 30.3,
         "best_single": 0,
-        "best_pos": 32,
+        "best_pos": 24,
         "dropped": 0,
         "history": [
           {
@@ -23648,6 +23946,11 @@
             "r": "Round 10",
             "p": 0,
             "pos": 35
+          },
+          {
+            "r": "Round 12",
+            "p": 0,
+            "pos": 24
           }
         ],
         "rank": 92
@@ -24051,7 +24354,7 @@
         "name": "lavnos",
         "points": 0,
         "points_all": 0,
-        "rounds": 1,
+        "rounds": 2,
         "wins": 0,
         "podiums": {
           "gold": 0,
@@ -24060,15 +24363,20 @@
         },
         "top5": 0,
         "avg_pts": 0.0,
-        "avg_pos": 35.0,
+        "avg_pos": 24.5,
         "best_single": 0,
-        "best_pos": 35,
+        "best_pos": 14,
         "dropped": 0,
         "history": [
           {
             "r": "Round 10",
             "p": 0,
             "pos": 35
+          },
+          {
+            "r": "Round 12",
+            "p": 0,
+            "pos": 14
           }
         ],
         "rank": 108
@@ -24100,7 +24408,7 @@
         "rank": 109
       },
       {
-        "name": "[T7]Heart",
+        "name": "Heart-TGV",
         "points": 0,
         "points_all": 0,
         "rounds": 1,
@@ -24280,6 +24588,84 @@
           }
         ],
         "rank": 116
+      },
+      {
+        "name": "Dartho Mas",
+        "points": 0,
+        "points_all": 0,
+        "rounds": 1,
+        "wins": 0,
+        "podiums": {
+          "gold": 0,
+          "silver": 0,
+          "bronze": 0
+        },
+        "top5": 0,
+        "avg_pts": 0.0,
+        "avg_pos": 13.0,
+        "best_single": 0,
+        "best_pos": 13,
+        "dropped": 0,
+        "history": [
+          {
+            "r": "Round 12",
+            "p": 0,
+            "pos": 13
+          }
+        ],
+        "rank": 117
+      },
+      {
+        "name": "Ethan",
+        "points": 0,
+        "points_all": 0,
+        "rounds": 1,
+        "wins": 0,
+        "podiums": {
+          "gold": 0,
+          "silver": 0,
+          "bronze": 0
+        },
+        "top5": 0,
+        "avg_pts": 0.0,
+        "avg_pos": 21.0,
+        "best_single": 0,
+        "best_pos": 21,
+        "dropped": 0,
+        "history": [
+          {
+            "r": "Round 12",
+            "p": 0,
+            "pos": 21
+          }
+        ],
+        "rank": 118
+      },
+      {
+        "name": "Geoloco",
+        "points": 0,
+        "points_all": 0,
+        "rounds": 1,
+        "wins": 0,
+        "podiums": {
+          "gold": 0,
+          "silver": 0,
+          "bronze": 0
+        },
+        "top5": 0,
+        "avg_pts": 0.0,
+        "avg_pos": 24.0,
+        "best_single": 0,
+        "best_pos": 24,
+        "dropped": 0,
+        "history": [
+          {
+            "r": "Round 12",
+            "p": 0,
+            "pos": 24
+          }
+        ],
+        "rank": 119
       }
     ],
     "round_strengths": {
@@ -24293,7 +24679,8 @@
       "Round 8": 92.9,
       "Round 9": 92.8,
       "Round 10": 93.5,
-      "Round 11": 92.1
+      "Round 11": 92.1,
+      "Round 12": 91.1
     },
     "round_dates": {
       "Round 1": "2026-09-16",
@@ -24306,7 +24693,8 @@
       "Round 8": "2026-11-04",
       "Round 9": "2026-11-11",
       "Round 10": "2026-11-18",
-      "Round 11": "2026-11-25"
+      "Round 11": "2026-11-25",
+      "Round 12": "2026-12-02"
     }
   },
   "PCDJ Ranking": {
@@ -24315,23 +24703,23 @@
       "Season 3",
       "Season 4"
     ],
-    "rounds_total": 32,
-    "best_of": 22,
+    "rounds_total": 33,
+    "best_of": 23,
     "points_scale": 20,
     "rankings": [
       {
         "name": "justMaki",
-        "points": 4180,
-        "points_all": 4820.0,
-        "rounds": 28,
+        "points": 4360,
+        "points_all": 5000.0,
+        "rounds": 29,
         "wins": 15,
         "podiums": {
           "gold": 15,
-          "silver": 5,
+          "silver": 6,
           "bronze": 5
         },
-        "top5": 26,
-        "avg_pts": 172.1,
+        "top5": 27,
+        "avg_pts": 172.4,
         "avg_pos": 2.1,
         "best_single": 200,
         "best_pos": 1,
@@ -24476,15 +24864,20 @@
             "r": "Season 4 Round 11",
             "p": 200,
             "pos": 1
+          },
+          {
+            "r": "Season 4 Round 12",
+            "p": 180,
+            "pos": 2
           }
         ],
         "rank": 1
       },
       {
         "name": "JakeAdjacent",
-        "points": 3460,
+        "points": 3520,
         "points_all": 3570.0,
-        "rounds": 27,
+        "rounds": 28,
         "wins": 4,
         "podiums": {
           "gold": 4,
@@ -24492,8 +24885,8 @@
           "bronze": 4
         },
         "top5": 20,
-        "avg_pts": 132.2,
-        "avg_pos": 4.5,
+        "avg_pts": 127.5,
+        "avg_pos": 4.7,
         "best_single": 200,
         "best_pos": 1,
         "dropped": 5,
@@ -24632,23 +25025,28 @@
             "r": "Season 4 Round 11",
             "p": 140,
             "pos": 4
+          },
+          {
+            "r": "Season 4 Round 12",
+            "p": 0,
+            "pos": 11
           }
         ],
         "rank": 2
       },
       {
         "name": "Lexer",
-        "points": 2810.0,
-        "points_all": 2890.0,
-        "rounds": 27,
+        "points": 2930.0,
+        "points_all": 3010.0,
+        "rounds": 28,
         "wins": 1,
         "podiums": {
           "gold": 1,
           "silver": 5,
           "bronze": 2
         },
-        "top5": 13,
-        "avg_pts": 107.0,
+        "top5": 14,
+        "avg_pts": 107.5,
         "avg_pos": 5.9,
         "best_single": 200,
         "best_pos": 1,
@@ -24788,6 +25186,11 @@
             "r": "Season 4 Round 11",
             "p": 180,
             "pos": 2
+          },
+          {
+            "r": "Season 4 Round 12",
+            "p": 120,
+            "pos": 5
           }
         ],
         "rank": 3
@@ -24920,18 +25323,18 @@
       },
       {
         "name": "Quickracer10",
-        "points": 2300.0,
-        "points_all": 2300.0,
-        "rounds": 23,
+        "points": 2460.0,
+        "points_all": 2460.0,
+        "rounds": 24,
         "wins": 3,
         "podiums": {
           "gold": 3,
           "silver": 2,
-          "bronze": 2
+          "bronze": 3
         },
-        "top5": 12,
-        "avg_pts": 100.0,
-        "avg_pos": 8.3,
+        "top5": 13,
+        "avg_pts": 102.5,
+        "avg_pos": 8.0,
         "best_single": 200,
         "best_pos": 1,
         "dropped": 1,
@@ -25050,6 +25453,11 @@
             "r": "Season 4 Round 10",
             "p": 180,
             "pos": 2
+          },
+          {
+            "r": "Season 4 Round 12",
+            "p": 160,
+            "pos": 3
           }
         ],
         "rank": 5
@@ -25152,9 +25560,9 @@
       },
       {
         "name": "Sterben",
-        "points": 1760.0,
-        "points_all": 1760.0,
-        "rounds": 18,
+        "points": 1860.0,
+        "points_all": 1860.0,
+        "rounds": 19,
         "wins": 0,
         "podiums": {
           "gold": 0,
@@ -25162,7 +25570,7 @@
           "bronze": 2
         },
         "top5": 10,
-        "avg_pts": 97.8,
+        "avg_pts": 97.9,
         "avg_pos": 6.8,
         "best_single": 180,
         "best_pos": 2,
@@ -25257,6 +25665,11 @@
             "r": "Season 4 Round 11",
             "p": 160,
             "pos": 3
+          },
+          {
+            "r": "Season 4 Round 12",
+            "p": 100,
+            "pos": 6
           }
         ],
         "rank": 7
@@ -25424,6 +25837,57 @@
         "rank": 9
       },
       {
+        "name": "Kernkob",
+        "points": 840,
+        "points_all": 840,
+        "rounds": 6,
+        "wins": 2,
+        "podiums": {
+          "gold": 2,
+          "silver": 2,
+          "bronze": 0
+        },
+        "top5": 4,
+        "avg_pts": 140.0,
+        "avg_pos": 6.8,
+        "best_single": 200,
+        "best_pos": 1,
+        "dropped": 0,
+        "history": [
+          {
+            "r": "Season 4 Round 1",
+            "p": 200,
+            "pos": 1
+          },
+          {
+            "r": "Season 4 Round 5",
+            "p": 180,
+            "pos": 2
+          },
+          {
+            "r": "Season 4 Round 9",
+            "p": 180,
+            "pos": 2
+          },
+          {
+            "r": "Season 4 Round 10",
+            "p": 0,
+            "pos": 28
+          },
+          {
+            "r": "Season 4 Round 11",
+            "p": 80,
+            "pos": 7
+          },
+          {
+            "r": "Season 4 Round 12",
+            "p": 200,
+            "pos": 1
+          }
+        ],
+        "rank": 10
+      },
+      {
         "name": "Minkus",
         "points": 800.0,
         "points_all": 800.0,
@@ -25507,7 +25971,7 @@
             "pos": 8
           }
         ],
-        "rank": 10
+        "rank": 11
       },
       {
         "name": "ping",
@@ -25593,7 +26057,7 @@
             "pos": 16
           }
         ],
-        "rank": 11
+        "rank": 12
       },
       {
         "name": "LKat",
@@ -25687,52 +26151,6 @@
             "r": "Season 4 Round 10",
             "p": 0,
             "pos": 28
-          }
-        ],
-        "rank": 12
-      },
-      {
-        "name": "Kernkob",
-        "points": 640,
-        "points_all": 640,
-        "rounds": 5,
-        "wins": 1,
-        "podiums": {
-          "gold": 1,
-          "silver": 2,
-          "bronze": 0
-        },
-        "top5": 3,
-        "avg_pts": 128.0,
-        "avg_pos": 8.0,
-        "best_single": 200,
-        "best_pos": 1,
-        "dropped": 0,
-        "history": [
-          {
-            "r": "Season 4 Round 1",
-            "p": 200,
-            "pos": 1
-          },
-          {
-            "r": "Season 4 Round 5",
-            "p": 180,
-            "pos": 2
-          },
-          {
-            "r": "Season 4 Round 9",
-            "p": 180,
-            "pos": 2
-          },
-          {
-            "r": "Season 4 Round 10",
-            "p": 0,
-            "pos": 28
-          },
-          {
-            "r": "Season 4 Round 11",
-            "p": 80,
-            "pos": 7
           }
         ],
         "rank": 13
@@ -25868,7 +26286,7 @@
         "name": "Azalea",
         "points": 520.0,
         "points_all": 520.0,
-        "rounds": 9,
+        "rounds": 10,
         "wins": 0,
         "podiums": {
           "gold": 0,
@@ -25876,8 +26294,8 @@
           "bronze": 1
         },
         "top5": 3,
-        "avg_pts": 57.8,
-        "avg_pos": 9.7,
+        "avg_pts": 52.0,
+        "avg_pos": 11.1,
         "best_single": 160,
         "best_pos": 3,
         "dropped": 0,
@@ -25926,6 +26344,11 @@
             "r": "Season 4 Round 11",
             "p": 0,
             "pos": 15
+          },
+          {
+            "r": "Season 4 Round 12",
+            "p": 0,
+            "pos": 24
           }
         ],
         "rank": 16
@@ -25946,7 +26369,7 @@
         "avg_pos": 13.6,
         "best_single": 160,
         "best_pos": 3,
-        "dropped": 1,
+        "dropped": 0,
         "history": [
           {
             "r": "Season 3 Round 1",
@@ -26070,7 +26493,7 @@
         "name": "icRS",
         "points": 520,
         "points_all": 520,
-        "rounds": 17,
+        "rounds": 18,
         "wins": 0,
         "podiums": {
           "gold": 0,
@@ -26078,8 +26501,8 @@
           "bronze": 0
         },
         "top5": 1,
-        "avg_pts": 30.6,
-        "avg_pos": 11.8,
+        "avg_pts": 28.9,
+        "avg_pos": 11.9,
         "best_single": 120,
         "best_pos": 5,
         "dropped": 0,
@@ -26168,6 +26591,11 @@
             "r": "Season 4 Round 11",
             "p": 40,
             "pos": 9
+          },
+          {
+            "r": "Season 4 Round 12",
+            "p": 0,
+            "pos": 14
           }
         ],
         "rank": 18
@@ -26356,6 +26784,117 @@
         "rank": 21
       },
       {
+        "name": "brrryy",
+        "points": 400.0,
+        "points_all": 400.0,
+        "rounds": 18,
+        "wins": 0,
+        "podiums": {
+          "gold": 0,
+          "silver": 0,
+          "bronze": 0
+        },
+        "top5": 1,
+        "avg_pts": 22.2,
+        "avg_pos": 13.1,
+        "best_single": 140,
+        "best_pos": 4,
+        "dropped": 0,
+        "history": [
+          {
+            "r": "Season 3 Round 2",
+            "p": 60,
+            "pos": 8
+          },
+          {
+            "r": "Season 3 Round 3",
+            "p": 40,
+            "pos": 9
+          },
+          {
+            "r": "Season 3 Round 5",
+            "p": 60,
+            "pos": 8
+          },
+          {
+            "r": "Season 3 Round 9",
+            "p": 0,
+            "pos": 13
+          },
+          {
+            "r": "Season 3 Round 10",
+            "p": 0,
+            "pos": 26
+          },
+          {
+            "r": "Season 3 Troll 3",
+            "p": 40.0,
+            "pos": 7
+          },
+          {
+            "r": "Season 3 Round 12",
+            "p": 20,
+            "pos": 10
+          },
+          {
+            "r": "Season 3 Round 13",
+            "p": 0,
+            "pos": 19
+          },
+          {
+            "r": "Season 3 Round 17",
+            "p": 0,
+            "pos": 13
+          },
+          {
+            "r": "Season 3 Round 20",
+            "p": 0,
+            "pos": 14
+          },
+          {
+            "r": "Season 4 Round 1",
+            "p": 40,
+            "pos": 9
+          },
+          {
+            "r": "Season 4 Round 3",
+            "p": 0,
+            "pos": 18
+          },
+          {
+            "r": "Season 4 Round 5",
+            "p": 0,
+            "pos": 13
+          },
+          {
+            "r": "Season 4 Round 6",
+            "p": 0,
+            "pos": 13
+          },
+          {
+            "r": "Season 4 Round 7",
+            "p": 0,
+            "pos": 18
+          },
+          {
+            "r": "Season 4 Round 10",
+            "p": 0,
+            "pos": 11
+          },
+          {
+            "r": "Season 4 Round 11",
+            "p": 0,
+            "pos": 22
+          },
+          {
+            "r": "Season 4 Round 12",
+            "p": 140,
+            "pos": 4
+          }
+        ],
+        "rank": 22
+      },
+      {
         "name": "microways",
         "points": 380,
         "points_all": 380,
@@ -26399,7 +26938,7 @@
             "pos": 5
           }
         ],
-        "rank": 22
+        "rank": 23
       },
       {
         "name": "Shattersmith",
@@ -26435,7 +26974,7 @@
             "pos": 2
           }
         ],
-        "rank": 23
+        "rank": 24
       },
       {
         "name": "Sandals",
@@ -26466,7 +27005,7 @@
             "pos": 3
           }
         ],
-        "rank": 24
+        "rank": 25
       },
       {
         "name": "Gimpel",
@@ -26597,13 +27136,13 @@
             "pos": 12
           }
         ],
-        "rank": 25
+        "rank": 26
       },
       {
         "name": "Noxitu",
         "points": 290.0,
         "points_all": 290.0,
-        "rounds": 24,
+        "rounds": 25,
         "wins": 0,
         "podiums": {
           "gold": 0,
@@ -26611,8 +27150,8 @@
           "bronze": 0
         },
         "top5": 0,
-        "avg_pts": 12.1,
-        "avg_pos": 16.3,
+        "avg_pts": 11.6,
+        "avg_pos": 16.5,
         "best_single": 60,
         "best_pos": 6,
         "dropped": 2,
@@ -26736,9 +27275,14 @@
             "r": "Season 4 Round 11",
             "p": 0,
             "pos": 11
+          },
+          {
+            "r": "Season 4 Round 12",
+            "p": 0,
+            "pos": 21
           }
         ],
-        "rank": 26
+        "rank": 27
       },
       {
         "name": "An Actual g00se",
@@ -26769,185 +27313,13 @@
             "pos": 5
           }
         ],
-        "rank": 27
-      },
-      {
-        "name": "brrryy",
-        "points": 260.0,
-        "points_all": 260.0,
-        "rounds": 17,
-        "wins": 0,
-        "podiums": {
-          "gold": 0,
-          "silver": 0,
-          "bronze": 0
-        },
-        "top5": 0,
-        "avg_pts": 15.3,
-        "avg_pos": 13.6,
-        "best_single": 60,
-        "best_pos": 7,
-        "dropped": 0,
-        "history": [
-          {
-            "r": "Season 3 Round 2",
-            "p": 60,
-            "pos": 8
-          },
-          {
-            "r": "Season 3 Round 3",
-            "p": 40,
-            "pos": 9
-          },
-          {
-            "r": "Season 3 Round 5",
-            "p": 60,
-            "pos": 8
-          },
-          {
-            "r": "Season 3 Round 9",
-            "p": 0,
-            "pos": 13
-          },
-          {
-            "r": "Season 3 Round 10",
-            "p": 0,
-            "pos": 26
-          },
-          {
-            "r": "Season 3 Troll 3",
-            "p": 40.0,
-            "pos": 7
-          },
-          {
-            "r": "Season 3 Round 12",
-            "p": 20,
-            "pos": 10
-          },
-          {
-            "r": "Season 3 Round 13",
-            "p": 0,
-            "pos": 19
-          },
-          {
-            "r": "Season 3 Round 17",
-            "p": 0,
-            "pos": 13
-          },
-          {
-            "r": "Season 3 Round 20",
-            "p": 0,
-            "pos": 14
-          },
-          {
-            "r": "Season 4 Round 1",
-            "p": 40,
-            "pos": 9
-          },
-          {
-            "r": "Season 4 Round 3",
-            "p": 0,
-            "pos": 18
-          },
-          {
-            "r": "Season 4 Round 5",
-            "p": 0,
-            "pos": 13
-          },
-          {
-            "r": "Season 4 Round 6",
-            "p": 0,
-            "pos": 13
-          },
-          {
-            "r": "Season 4 Round 7",
-            "p": 0,
-            "pos": 18
-          },
-          {
-            "r": "Season 4 Round 10",
-            "p": 0,
-            "pos": 11
-          },
-          {
-            "r": "Season 4 Round 11",
-            "p": 0,
-            "pos": 22
-          }
-        ],
         "rank": 28
       },
       {
-        "name": "gilgool",
-        "points": 220,
-        "points_all": 220,
-        "rounds": 9,
-        "wins": 0,
-        "podiums": {
-          "gold": 0,
-          "silver": 0,
-          "bronze": 0
-        },
-        "top5": 1,
-        "avg_pts": 24.4,
-        "avg_pos": 17.3,
-        "best_single": 120,
-        "best_pos": 5,
-        "dropped": 0,
-        "history": [
-          {
-            "r": "Season 3 Round 1",
-            "p": 100,
-            "pos": 6
-          },
-          {
-            "r": "Season 3 Round 5",
-            "p": 0,
-            "pos": 14
-          },
-          {
-            "r": "Season 3 Round 6",
-            "p": 0,
-            "pos": 20
-          },
-          {
-            "r": "Season 4 Round 1",
-            "p": 0,
-            "pos": 21
-          },
-          {
-            "r": "Season 4 Round 2",
-            "p": 120,
-            "pos": 5
-          },
-          {
-            "r": "Season 4 Round 3",
-            "p": 0,
-            "pos": 13
-          },
-          {
-            "r": "Season 4 Round 7",
-            "p": 0,
-            "pos": 24
-          },
-          {
-            "r": "Season 4 Round 10",
-            "p": 0,
-            "pos": 26
-          },
-          {
-            "r": "Season 4 Round 11",
-            "p": 0,
-            "pos": 27
-          }
-        ],
-        "rank": 29
-      },
-      {
         "name": "Matic_D",
-        "points": 220.0,
-        "points_all": 220.0,
-        "rounds": 26,
+        "points": 240.0,
+        "points_all": 240.0,
+        "rounds": 27,
         "wins": 0,
         "podiums": {
           "gold": 0,
@@ -26955,8 +27327,8 @@
           "bronze": 0
         },
         "top5": 0,
-        "avg_pts": 8.5,
-        "avg_pos": 17.2,
+        "avg_pts": 8.9,
+        "avg_pos": 16.9,
         "best_single": 100,
         "best_pos": 6,
         "dropped": 4,
@@ -27090,15 +27462,20 @@
             "r": "Season 4 Round 11",
             "p": 0,
             "pos": 18
+          },
+          {
+            "r": "Season 4 Round 12",
+            "p": 20,
+            "pos": 10
           }
         ],
-        "rank": 30
+        "rank": 29
       },
       {
-        "name": "IronDragon111000",
-        "points": 200,
-        "points_all": 200,
-        "rounds": 10,
+        "name": "gilgool",
+        "points": 220,
+        "points_all": 220,
+        "rounds": 9,
         "wins": 0,
         "podiums": {
           "gold": 0,
@@ -27106,268 +27483,65 @@
           "bronze": 0
         },
         "top5": 1,
-        "avg_pts": 20.0,
-        "avg_pos": 15.6,
-        "best_single": 140,
-        "best_pos": 4,
-        "dropped": 0,
-        "history": [
-          {
-            "r": "Season 3 Round 9",
-            "p": 0,
-            "pos": 19
-          },
-          {
-            "r": "Season 3 Round 20",
-            "p": 0,
-            "pos": 27
-          },
-          {
-            "r": "Season 4 Round 2",
-            "p": 140,
-            "pos": 4
-          },
-          {
-            "r": "Season 4 Round 3",
-            "p": 60,
-            "pos": 8
-          },
-          {
-            "r": "Season 4 Round 4",
-            "p": 0,
-            "pos": 15
-          },
-          {
-            "r": "Season 4 Round 6",
-            "p": 0,
-            "pos": 11
-          },
-          {
-            "r": "Season 4 Round 7",
-            "p": 0,
-            "pos": 24
-          },
-          {
-            "r": "Season 4 Round 9",
-            "p": 0,
-            "pos": 20
-          },
-          {
-            "r": "Season 4 Round 10",
-            "p": 0,
-            "pos": 14
-          },
-          {
-            "r": "Season 4 Round 11",
-            "p": 0,
-            "pos": 14
-          }
-        ],
-        "rank": 31
-      },
-      {
-        "name": "Hi Im Yolo",
-        "points": 200.0,
-        "points_all": 200.0,
-        "rounds": 15,
-        "wins": 0,
-        "podiums": {
-          "gold": 0,
-          "silver": 0,
-          "bronze": 0
-        },
-        "top5": 0,
-        "avg_pts": 13.3,
-        "avg_pos": 14.8,
-        "best_single": 40,
-        "best_pos": 7,
-        "dropped": 0,
-        "history": [
-          {
-            "r": "Season 3 Round 2",
-            "p": 40,
-            "pos": 9
-          },
-          {
-            "r": "Season 3 Round 5",
-            "p": 0,
-            "pos": 30
-          },
-          {
-            "r": "Season 3 Round 6",
-            "p": 40,
-            "pos": 9
-          },
-          {
-            "r": "Season 3 Round 8",
-            "p": 40,
-            "pos": 9
-          },
-          {
-            "r": "Season 3 Round 10",
-            "p": 0,
-            "pos": 15
-          },
-          {
-            "r": "Season 3 Troll 3",
-            "p": 40.0,
-            "pos": 7
-          },
-          {
-            "r": "Season 3 Round 13",
-            "p": 20,
-            "pos": 10
-          },
-          {
-            "r": "Season 3 Round 15",
-            "p": 0,
-            "pos": 13
-          },
-          {
-            "r": "Season 3 Round 16",
-            "p": 20,
-            "pos": 10
-          },
-          {
-            "r": "Season 3 Round 17",
-            "p": 0,
-            "pos": 32
-          },
-          {
-            "r": "Season 3 Round 18",
-            "p": 0,
-            "pos": 11
-          },
-          {
-            "r": "Season 3 Round 20",
-            "p": 0,
-            "pos": 12
-          },
-          {
-            "r": "Season 4 Round 7",
-            "p": 0,
-            "pos": 13
-          },
-          {
-            "r": "Season 4 Round 9",
-            "p": 0,
-            "pos": 21
-          },
-          {
-            "r": "Season 4 Round 11",
-            "p": 0,
-            "pos": 21
-          }
-        ],
-        "rank": 32
-      },
-      {
-        "name": "MALIYO",
-        "points": 180,
-        "points_all": 180,
-        "rounds": 7,
-        "wins": 0,
-        "podiums": {
-          "gold": 0,
-          "silver": 0,
-          "bronze": 1
-        },
-        "top5": 1,
-        "avg_pts": 25.7,
-        "avg_pos": 18.3,
-        "best_single": 160,
-        "best_pos": 3,
-        "dropped": 0,
-        "history": [
-          {
-            "r": "Season 3 Round 16",
-            "p": 0,
-            "pos": 16
-          },
-          {
-            "r": "Season 3 Round 17",
-            "p": 0,
-            "pos": 24
-          },
-          {
-            "r": "Season 4 Round 1",
-            "p": 20,
-            "pos": 10
-          },
-          {
-            "r": "Season 4 Round 5",
-            "p": 0,
-            "pos": 29
-          },
-          {
-            "r": "Season 4 Round 7",
-            "p": 0,
-            "pos": 18
-          },
-          {
-            "r": "Season 4 Round 8",
-            "p": 0,
-            "pos": 28
-          },
-          {
-            "r": "Season 4 Round 9",
-            "p": 160,
-            "pos": 3
-          }
-        ],
-        "rank": 33
-      },
-      {
-        "name": "rtube",
-        "points": 170.0,
-        "points_all": 170.0,
-        "rounds": 5,
-        "wins": 0,
-        "podiums": {
-          "gold": 0,
-          "silver": 0,
-          "bronze": 0
-        },
-        "top5": 1,
-        "avg_pts": 34.0,
-        "avg_pos": 17.4,
+        "avg_pts": 24.4,
+        "avg_pos": 17.3,
         "best_single": 120,
         "best_pos": 5,
         "dropped": 0,
         "history": [
           {
-            "r": "Season 3 Round 9",
+            "r": "Season 3 Round 1",
+            "p": 100,
+            "pos": 6
+          },
+          {
+            "r": "Season 3 Round 5",
             "p": 0,
-            "pos": 25
+            "pos": 14
           },
           {
-            "r": "Season 3 Troll 3",
-            "p": 10.0,
-            "pos": 10
+            "r": "Season 3 Round 6",
+            "p": 0,
+            "pos": 20
           },
           {
-            "r": "Season 3 Round 12",
+            "r": "Season 4 Round 1",
+            "p": 0,
+            "pos": 21
+          },
+          {
+            "r": "Season 4 Round 2",
             "p": 120,
             "pos": 5
           },
           {
-            "r": "Season 4 Round 7",
+            "r": "Season 4 Round 3",
             "p": 0,
-            "pos": 38
+            "pos": 13
           },
           {
-            "r": "Season 4 Round 8",
-            "p": 40,
-            "pos": 9
+            "r": "Season 4 Round 7",
+            "p": 0,
+            "pos": 24
+          },
+          {
+            "r": "Season 4 Round 10",
+            "p": 0,
+            "pos": 26
+          },
+          {
+            "r": "Season 4 Round 11",
+            "p": 0,
+            "pos": 27
           }
         ],
-        "rank": 34
+        "rank": 30
       },
       {
         "name": "Six",
-        "points": 160.0,
-        "points_all": 160.0,
-        "rounds": 24,
+        "points": 200.0,
+        "points_all": 200.0,
+        "rounds": 25,
         "wins": 1,
         "podiums": {
           "gold": 1,
@@ -27375,8 +27549,8 @@
           "bronze": 0
         },
         "top5": 1,
-        "avg_pts": 6.7,
-        "avg_pos": 17.5,
+        "avg_pts": 8.0,
+        "avg_pos": 17.1,
         "best_single": 100.0,
         "best_pos": 1,
         "dropped": 2,
@@ -27500,15 +27674,20 @@
             "r": "Season 4 Round 11",
             "p": 0,
             "pos": 25
+          },
+          {
+            "r": "Season 4 Round 12",
+            "p": 40,
+            "pos": 9
           }
         ],
-        "rank": 35
+        "rank": 31
       },
       {
-        "name": "Heart-TGV",
-        "points": 120,
-        "points_all": 120,
-        "rounds": 3,
+        "name": "IronDragon111000",
+        "points": 200,
+        "points_all": 200,
+        "rounds": 10,
         "wins": 0,
         "podiums": {
           "gold": 0,
@@ -27516,35 +27695,70 @@
           "bronze": 0
         },
         "top5": 1,
-        "avg_pts": 40.0,
-        "avg_pos": 11.3,
-        "best_single": 120,
-        "best_pos": 5,
+        "avg_pts": 20.0,
+        "avg_pos": 15.6,
+        "best_single": 140,
+        "best_pos": 4,
         "dropped": 0,
         "history": [
           {
-            "r": "Season 3 Round 8",
-            "p": 0,
-            "pos": 12
-          },
-          {
             "r": "Season 3 Round 9",
             "p": 0,
-            "pos": 17
+            "pos": 19
           },
           {
-            "r": "Season 3 Round 16",
-            "p": 120,
-            "pos": 5
+            "r": "Season 3 Round 20",
+            "p": 0,
+            "pos": 27
+          },
+          {
+            "r": "Season 4 Round 2",
+            "p": 140,
+            "pos": 4
+          },
+          {
+            "r": "Season 4 Round 3",
+            "p": 60,
+            "pos": 8
+          },
+          {
+            "r": "Season 4 Round 4",
+            "p": 0,
+            "pos": 15
+          },
+          {
+            "r": "Season 4 Round 6",
+            "p": 0,
+            "pos": 11
+          },
+          {
+            "r": "Season 4 Round 7",
+            "p": 0,
+            "pos": 24
+          },
+          {
+            "r": "Season 4 Round 9",
+            "p": 0,
+            "pos": 20
+          },
+          {
+            "r": "Season 4 Round 10",
+            "p": 0,
+            "pos": 14
+          },
+          {
+            "r": "Season 4 Round 11",
+            "p": 0,
+            "pos": 14
           }
         ],
-        "rank": 36
+        "rank": 32
       },
       {
-        "name": "K410K3N",
-        "points": 120.0,
-        "points_all": 120.0,
-        "rounds": 18,
+        "name": "Hi Im Yolo",
+        "points": 200.0,
+        "points_all": 200.0,
+        "rounds": 16,
         "wins": 0,
         "podiums": {
           "gold": 0,
@@ -27552,8 +27766,165 @@
           "bronze": 0
         },
         "top5": 0,
-        "avg_pts": 6.7,
-        "avg_pos": 20.4,
+        "avg_pts": 12.5,
+        "avg_pos": 14.8,
+        "best_single": 40,
+        "best_pos": 7,
+        "dropped": 0,
+        "history": [
+          {
+            "r": "Season 3 Round 2",
+            "p": 40,
+            "pos": 9
+          },
+          {
+            "r": "Season 3 Round 5",
+            "p": 0,
+            "pos": 30
+          },
+          {
+            "r": "Season 3 Round 6",
+            "p": 40,
+            "pos": 9
+          },
+          {
+            "r": "Season 3 Round 8",
+            "p": 40,
+            "pos": 9
+          },
+          {
+            "r": "Season 3 Round 10",
+            "p": 0,
+            "pos": 15
+          },
+          {
+            "r": "Season 3 Troll 3",
+            "p": 40.0,
+            "pos": 7
+          },
+          {
+            "r": "Season 3 Round 13",
+            "p": 20,
+            "pos": 10
+          },
+          {
+            "r": "Season 3 Round 15",
+            "p": 0,
+            "pos": 13
+          },
+          {
+            "r": "Season 3 Round 16",
+            "p": 20,
+            "pos": 10
+          },
+          {
+            "r": "Season 3 Round 17",
+            "p": 0,
+            "pos": 32
+          },
+          {
+            "r": "Season 3 Round 18",
+            "p": 0,
+            "pos": 11
+          },
+          {
+            "r": "Season 3 Round 20",
+            "p": 0,
+            "pos": 12
+          },
+          {
+            "r": "Season 4 Round 7",
+            "p": 0,
+            "pos": 13
+          },
+          {
+            "r": "Season 4 Round 9",
+            "p": 0,
+            "pos": 21
+          },
+          {
+            "r": "Season 4 Round 11",
+            "p": 0,
+            "pos": 21
+          },
+          {
+            "r": "Season 4 Round 12",
+            "p": 0,
+            "pos": 14
+          }
+        ],
+        "rank": 33
+      },
+      {
+        "name": "MALIYO",
+        "points": 180,
+        "points_all": 180,
+        "rounds": 7,
+        "wins": 0,
+        "podiums": {
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        },
+        "top5": 1,
+        "avg_pts": 25.7,
+        "avg_pos": 18.3,
+        "best_single": 160,
+        "best_pos": 3,
+        "dropped": 0,
+        "history": [
+          {
+            "r": "Season 3 Round 16",
+            "p": 0,
+            "pos": 16
+          },
+          {
+            "r": "Season 3 Round 17",
+            "p": 0,
+            "pos": 24
+          },
+          {
+            "r": "Season 4 Round 1",
+            "p": 20,
+            "pos": 10
+          },
+          {
+            "r": "Season 4 Round 5",
+            "p": 0,
+            "pos": 29
+          },
+          {
+            "r": "Season 4 Round 7",
+            "p": 0,
+            "pos": 18
+          },
+          {
+            "r": "Season 4 Round 8",
+            "p": 0,
+            "pos": 28
+          },
+          {
+            "r": "Season 4 Round 9",
+            "p": 160,
+            "pos": 3
+          }
+        ],
+        "rank": 34
+      },
+      {
+        "name": "K410K3N",
+        "points": 180.0,
+        "points_all": 180.0,
+        "rounds": 19,
+        "wins": 0,
+        "podiums": {
+          "gold": 0,
+          "silver": 0,
+          "bronze": 0
+        },
+        "top5": 0,
+        "avg_pts": 9.5,
+        "avg_pos": 19.8,
         "best_single": 80,
         "best_pos": 7,
         "dropped": 0,
@@ -27647,6 +28018,98 @@
             "r": "Season 4 Round 10",
             "p": 0,
             "pos": 15
+          },
+          {
+            "r": "Season 4 Round 12",
+            "p": 60,
+            "pos": 8
+          }
+        ],
+        "rank": 35
+      },
+      {
+        "name": "rtube",
+        "points": 170.0,
+        "points_all": 170.0,
+        "rounds": 5,
+        "wins": 0,
+        "podiums": {
+          "gold": 0,
+          "silver": 0,
+          "bronze": 0
+        },
+        "top5": 1,
+        "avg_pts": 34.0,
+        "avg_pos": 17.4,
+        "best_single": 120,
+        "best_pos": 5,
+        "dropped": 0,
+        "history": [
+          {
+            "r": "Season 3 Round 9",
+            "p": 0,
+            "pos": 25
+          },
+          {
+            "r": "Season 3 Troll 3",
+            "p": 10.0,
+            "pos": 10
+          },
+          {
+            "r": "Season 3 Round 12",
+            "p": 120,
+            "pos": 5
+          },
+          {
+            "r": "Season 4 Round 7",
+            "p": 0,
+            "pos": 38
+          },
+          {
+            "r": "Season 4 Round 8",
+            "p": 40,
+            "pos": 9
+          }
+        ],
+        "rank": 36
+      },
+      {
+        "name": "Heart-TGV",
+        "points": 120,
+        "points_all": 120,
+        "rounds": 4,
+        "wins": 0,
+        "podiums": {
+          "gold": 0,
+          "silver": 0,
+          "bronze": 0
+        },
+        "top5": 1,
+        "avg_pts": 30.0,
+        "avg_pos": 12.8,
+        "best_single": 120,
+        "best_pos": 5,
+        "dropped": 0,
+        "history": [
+          {
+            "r": "Season 3 Round 8",
+            "p": 0,
+            "pos": 12
+          },
+          {
+            "r": "Season 3 Round 9",
+            "p": 0,
+            "pos": 17
+          },
+          {
+            "r": "Season 3 Round 16",
+            "p": 120,
+            "pos": 5
+          },
+          {
+            "r": "Season 4 Round 11",
+            "p": 0,
+            "pos": 17
           }
         ],
         "rank": 37
@@ -27877,6 +28340,52 @@
         "rank": 42
       },
       {
+        "name": "DeiRex",
+        "points": 100,
+        "points_all": 100,
+        "rounds": 5,
+        "wins": 0,
+        "podiums": {
+          "gold": 0,
+          "silver": 0,
+          "bronze": 0
+        },
+        "top5": 0,
+        "avg_pts": 20.0,
+        "avg_pos": 17.2,
+        "best_single": 80,
+        "best_pos": 7,
+        "dropped": 0,
+        "history": [
+          {
+            "r": "Season 4 Round 2",
+            "p": 0,
+            "pos": 19
+          },
+          {
+            "r": "Season 4 Round 3",
+            "p": 0,
+            "pos": 26
+          },
+          {
+            "r": "Season 4 Round 5",
+            "p": 20,
+            "pos": 10
+          },
+          {
+            "r": "Season 4 Round 11",
+            "p": 0,
+            "pos": 24
+          },
+          {
+            "r": "Season 4 Round 12",
+            "p": 80,
+            "pos": 7
+          }
+        ],
+        "rank": 43
+      },
+      {
         "name": "redal",
         "points": 100,
         "points_all": 100,
@@ -27935,7 +28444,7 @@
             "pos": 13
           }
         ],
-        "rank": 43
+        "rank": 44
       },
       {
         "name": "Renergy",
@@ -27961,7 +28470,7 @@
             "pos": 7
           }
         ],
-        "rank": 44
+        "rank": 45
       },
       {
         "name": "Clowny",
@@ -27992,7 +28501,7 @@
             "pos": 24
           }
         ],
-        "rank": 45
+        "rank": 46
       },
       {
         "name": "St Nicholas",
@@ -28028,7 +28537,7 @@
             "pos": 8
           }
         ],
-        "rank": 46
+        "rank": 47
       },
       {
         "name": "Redstony",
@@ -28064,7 +28573,7 @@
             "pos": 11
           }
         ],
-        "rank": 47
+        "rank": 48
       },
       {
         "name": "R0nanC",
@@ -28140,7 +28649,7 @@
             "pos": 9
           }
         ],
-        "rank": 48
+        "rank": 49
       },
       {
         "name": "GuAlexItar",
@@ -28166,7 +28675,7 @@
             "pos": 9
           }
         ],
-        "rank": 49
+        "rank": 50
       },
       {
         "name": "ferinine",
@@ -28197,7 +28706,7 @@
             "pos": 20
           }
         ],
-        "rank": 50
+        "rank": 51
       },
       {
         "name": "Murrl",
@@ -28233,7 +28742,7 @@
             "pos": 10
           }
         ],
-        "rank": 51
+        "rank": 52
       },
       {
         "name": "BB_Benji",
@@ -28274,7 +28783,7 @@
             "pos": 15
           }
         ],
-        "rank": 52
+        "rank": 53
       },
       {
         "name": "[EEN] Hang Chang-Pang",
@@ -28315,7 +28824,7 @@
             "pos": 9
           }
         ],
-        "rank": 53
+        "rank": 54
       },
       {
         "name": "wunderBarr",
@@ -28356,7 +28865,7 @@
             "pos": 13
           }
         ],
-        "rank": 54
+        "rank": 55
       },
       {
         "name": "M4rv",
@@ -28402,13 +28911,13 @@
             "pos": 23
           }
         ],
-        "rank": 55
+        "rank": 56
       },
       {
         "name": "aizpun",
         "points": 40.0,
         "points_all": 40.0,
-        "rounds": 20,
+        "rounds": 21,
         "wins": 0,
         "podiums": {
           "gold": 0,
@@ -28416,8 +28925,8 @@
           "bronze": 0
         },
         "top5": 0,
-        "avg_pts": 2.0,
-        "avg_pos": 19.3,
+        "avg_pts": 1.9,
+        "avg_pos": 19.0,
         "best_single": 40,
         "best_pos": 9,
         "dropped": 0,
@@ -28521,9 +29030,14 @@
             "r": "Season 4 Round 11",
             "p": 0,
             "pos": 19
+          },
+          {
+            "r": "Season 4 Round 12",
+            "p": 0,
+            "pos": 14
           }
         ],
-        "rank": 56
+        "rank": 57
       },
       {
         "name": "Jsus",
@@ -28549,7 +29063,7 @@
             "pos": 9
           }
         ],
-        "rank": 57
+        "rank": 58
       },
       {
         "name": "Maki",
@@ -28575,7 +29089,7 @@
             "pos": 9
           }
         ],
-        "rank": 58
+        "rank": 59
       },
       {
         "name": "SkyPromp",
@@ -28601,7 +29115,7 @@
             "pos": 9
           }
         ],
-        "rank": 59
+        "rank": 60
       },
       {
         "name": "Solitar",
@@ -28627,7 +29141,7 @@
             "pos": 9
           }
         ],
-        "rank": 60
+        "rank": 61
       },
       {
         "name": "Valco",
@@ -28653,7 +29167,7 @@
             "pos": 9
           }
         ],
-        "rank": 61
+        "rank": 62
       },
       {
         "name": "[XTR]Hawk",
@@ -28679,7 +29193,7 @@
             "pos": 9
           }
         ],
-        "rank": 62
+        "rank": 63
       },
       {
         "name": "agix",
@@ -28705,7 +29219,7 @@
             "pos": 10
           }
         ],
-        "rank": 63
+        "rank": 64
       },
       {
         "name": "376",
@@ -28736,7 +29250,7 @@
             "pos": 9
           }
         ],
-        "rank": 64
+        "rank": 65
       },
       {
         "name": "void",
@@ -28767,7 +29281,7 @@
             "pos": 10
           }
         ],
-        "rank": 65
+        "rank": 66
       },
       {
         "name": "Hellmet",
@@ -28798,54 +29312,13 @@
             "pos": 29
           }
         ],
-        "rank": 66
-      },
-      {
-        "name": "DeiRex",
-        "points": 20,
-        "points_all": 20,
-        "rounds": 4,
-        "wins": 0,
-        "podiums": {
-          "gold": 0,
-          "silver": 0,
-          "bronze": 0
-        },
-        "top5": 0,
-        "avg_pts": 5.0,
-        "avg_pos": 19.8,
-        "best_single": 20,
-        "best_pos": 10,
-        "dropped": 0,
-        "history": [
-          {
-            "r": "Season 4 Round 2",
-            "p": 0,
-            "pos": 19
-          },
-          {
-            "r": "Season 4 Round 3",
-            "p": 0,
-            "pos": 26
-          },
-          {
-            "r": "Season 4 Round 5",
-            "p": 20,
-            "pos": 10
-          },
-          {
-            "r": "Season 4 Round 11",
-            "p": 0,
-            "pos": 24
-          }
-        ],
         "rank": 67
       },
       {
         "name": "DragonShadow84290",
         "points": 20.0,
         "points_all": 20.0,
-        "rounds": 5,
+        "rounds": 6,
         "wins": 0,
         "podiums": {
           "gold": 0,
@@ -28853,8 +29326,8 @@
           "bronze": 0
         },
         "top5": 0,
-        "avg_pts": 4.0,
-        "avg_pos": 27.0,
+        "avg_pts": 3.3,
+        "avg_pos": 26.5,
         "best_single": 20.0,
         "best_pos": 9,
         "dropped": 0,
@@ -28883,6 +29356,11 @@
             "r": "Season 4 Round 10",
             "p": 0,
             "pos": 35
+          },
+          {
+            "r": "Season 4 Round 12",
+            "p": 0,
+            "pos": 24
           }
         ],
         "rank": 68
@@ -29478,7 +29956,7 @@
         "name": "Shinikage221",
         "points": 0.0,
         "points_all": 0.0,
-        "rounds": 17,
+        "rounds": 18,
         "wins": 0,
         "podiums": {
           "gold": 0,
@@ -29487,7 +29965,7 @@
         },
         "top5": 0,
         "avg_pts": 0.0,
-        "avg_pos": 26.2,
+        "avg_pos": 25.9,
         "best_single": 0,
         "best_pos": 21,
         "dropped": 0,
@@ -29576,6 +30054,11 @@
             "r": "Season 4 Round 11",
             "p": 0,
             "pos": 32
+          },
+          {
+            "r": "Season 4 Round 12",
+            "p": 0,
+            "pos": 21
           }
         ],
         "rank": 81
@@ -29615,7 +30098,7 @@
         "name": "Dartho Mas",
         "points": 0,
         "points_all": 0,
-        "rounds": 2,
+        "rounds": 3,
         "wins": 0,
         "podiums": {
           "gold": 0,
@@ -29624,9 +30107,9 @@
         },
         "top5": 0,
         "avg_pts": 0.0,
-        "avg_pos": 25.0,
+        "avg_pos": 21.0,
         "best_single": 0,
-        "best_pos": 23,
+        "best_pos": 13,
         "dropped": 0,
         "history": [
           {
@@ -29638,6 +30121,11 @@
             "r": "Season 3 Round 15",
             "p": 0,
             "pos": 23
+          },
+          {
+            "r": "Season 4 Round 12",
+            "p": 0,
+            "pos": 13
           }
         ],
         "rank": 83
@@ -31969,7 +32457,7 @@
         "name": "[MIB]Joe Beidl",
         "points": 0,
         "points_all": 0,
-        "rounds": 2,
+        "rounds": 3,
         "wins": 0,
         "podiums": {
           "gold": 0,
@@ -31978,7 +32466,7 @@
         },
         "top5": 0,
         "avg_pts": 0.0,
-        "avg_pos": 21.0,
+        "avg_pos": 20.0,
         "best_single": 0,
         "best_pos": 18,
         "dropped": 0,
@@ -31992,6 +32480,11 @@
             "r": "Season 4 Round 6",
             "p": 0,
             "pos": 24
+          },
+          {
+            "r": "Season 4 Round 12",
+            "p": 0,
+            "pos": 18
           }
         ],
         "rank": 162
@@ -32607,7 +33100,7 @@
         "name": "variableferret",
         "points": 0,
         "points_all": 0,
-        "rounds": 6,
+        "rounds": 7,
         "wins": 0,
         "podiums": {
           "gold": 0,
@@ -32616,9 +33109,9 @@
         },
         "top5": 0,
         "avg_pts": 0.0,
-        "avg_pos": 20.8,
+        "avg_pos": 19.6,
         "best_single": 0,
-        "best_pos": 16,
+        "best_pos": 12,
         "dropped": 0,
         "history": [
           {
@@ -32650,6 +33143,11 @@
             "r": "Season 4 Round 10",
             "p": 0,
             "pos": 16
+          },
+          {
+            "r": "Season 4 Round 12",
+            "p": 0,
+            "pos": 12
           }
         ],
         "rank": 185
@@ -32819,7 +33317,7 @@
         "name": "[bad]kkincaid97",
         "points": 0,
         "points_all": 0,
-        "rounds": 4,
+        "rounds": 5,
         "wins": 0,
         "podiums": {
           "gold": 0,
@@ -32828,9 +33326,9 @@
         },
         "top5": 0,
         "avg_pts": 0.0,
-        "avg_pos": 27.0,
+        "avg_pos": 25.4,
         "best_single": 0,
-        "best_pos": 23,
+        "best_pos": 19,
         "dropped": 0,
         "history": [
           {
@@ -32852,6 +33350,11 @@
             "r": "Season 4 Round 9",
             "p": 0,
             "pos": 28
+          },
+          {
+            "r": "Season 4 Round 12",
+            "p": 0,
+            "pos": 19
           }
         ],
         "rank": 192
@@ -32990,7 +33493,7 @@
         "name": "ActuallyRuben",
         "points": 0,
         "points_all": 0,
-        "rounds": 3,
+        "rounds": 4,
         "wins": 0,
         "podiums": {
           "gold": 0,
@@ -32999,9 +33502,9 @@
         },
         "top5": 0,
         "avg_pts": 0.0,
-        "avg_pos": 29.0,
+        "avg_pos": 26.8,
         "best_single": 0,
-        "best_pos": 28,
+        "best_pos": 20,
         "dropped": 0,
         "history": [
           {
@@ -33018,6 +33521,11 @@
             "r": "Season 4 Round 11",
             "p": 0,
             "pos": 29
+          },
+          {
+            "r": "Season 4 Round 12",
+            "p": 0,
+            "pos": 20
           }
         ],
         "rank": 198
@@ -33582,7 +34090,7 @@
         "name": "lavnos",
         "points": 0,
         "points_all": 0,
-        "rounds": 1,
+        "rounds": 2,
         "wins": 0,
         "podiums": {
           "gold": 0,
@@ -33591,44 +34099,23 @@
         },
         "top5": 0,
         "avg_pts": 0.0,
-        "avg_pos": 35.0,
+        "avg_pos": 24.5,
         "best_single": 0,
-        "best_pos": 35,
+        "best_pos": 14,
         "dropped": 0,
         "history": [
           {
             "r": "Season 4 Round 10",
             "p": 0,
             "pos": 35
+          },
+          {
+            "r": "Season 4 Round 12",
+            "p": 0,
+            "pos": 14
           }
         ],
         "rank": 220
-      },
-      {
-        "name": "[T7]Heart",
-        "points": 0,
-        "points_all": 0,
-        "rounds": 1,
-        "wins": 0,
-        "podiums": {
-          "gold": 0,
-          "silver": 0,
-          "bronze": 0
-        },
-        "top5": 0,
-        "avg_pts": 0.0,
-        "avg_pos": 17.0,
-        "best_single": 0,
-        "best_pos": 17,
-        "dropped": 0,
-        "history": [
-          {
-            "r": "Season 4 Round 11",
-            "p": 0,
-            "pos": 17
-          }
-        ],
-        "rank": 221
       },
       {
         "name": "Kodiak",
@@ -33654,7 +34141,7 @@
             "pos": 20
           }
         ],
-        "rank": 222
+        "rank": 221
       },
       {
         "name": "perdant",
@@ -33680,7 +34167,7 @@
             "pos": 26
           }
         ],
-        "rank": 223
+        "rank": 222
       },
       {
         "name": "Hunter",
@@ -33706,7 +34193,7 @@
             "pos": 30
           }
         ],
-        "rank": 224
+        "rank": 223
       },
       {
         "name": "Dango the Mango",
@@ -33732,7 +34219,7 @@
             "pos": 34
           }
         ],
-        "rank": 225
+        "rank": 224
       },
       {
         "name": "Der f\u00fcrchterliche Chancentod",
@@ -33758,22 +34245,74 @@
             "pos": 34
           }
         ],
+        "rank": 225
+      },
+      {
+        "name": "Ethan",
+        "points": 0,
+        "points_all": 0,
+        "rounds": 1,
+        "wins": 0,
+        "podiums": {
+          "gold": 0,
+          "silver": 0,
+          "bronze": 0
+        },
+        "top5": 0,
+        "avg_pts": 0.0,
+        "avg_pos": 21.0,
+        "best_single": 0,
+        "best_pos": 21,
+        "dropped": 0,
+        "history": [
+          {
+            "r": "Season 4 Round 12",
+            "p": 0,
+            "pos": 21
+          }
+        ],
         "rank": 226
+      },
+      {
+        "name": "Geoloco",
+        "points": 0,
+        "points_all": 0,
+        "rounds": 1,
+        "wins": 0,
+        "podiums": {
+          "gold": 0,
+          "silver": 0,
+          "bronze": 0
+        },
+        "top5": 0,
+        "avg_pts": 0.0,
+        "avg_pos": 24.0,
+        "best_single": 0,
+        "best_pos": 24,
+        "dropped": 0,
+        "history": [
+          {
+            "r": "Season 4 Round 12",
+            "p": 0,
+            "pos": 24
+          }
+        ],
+        "rank": 227
       }
     ],
     "championship": [
       {
         "name": "justMaki",
-        "points": 232,
-        "points_all": 232,
-        "rounds": 26,
+        "points": 241,
+        "points_all": 241,
+        "rounds": 27,
         "wins": 14,
         "podiums": {
           "gold": 14,
-          "silver": 5,
+          "silver": 6,
           "bronze": 4
         },
-        "top5": 24,
+        "top5": 25,
         "avg_pts": 8.9,
         "avg_pos": 2.1,
         "best_single": 10,
@@ -33909,6 +34448,11 @@
             "r": "Season 4 Round 11",
             "p": 10,
             "pos": 1
+          },
+          {
+            "r": "Season 4 Round 12",
+            "p": 9,
+            "pos": 2
           }
         ],
         "rank": 1
@@ -33917,7 +34461,7 @@
         "name": "JakeAdjacent",
         "points": 177,
         "points_all": 177,
-        "rounds": 26,
+        "rounds": 27,
         "wins": 4,
         "podiums": {
           "gold": 4,
@@ -33925,8 +34469,8 @@
           "bronze": 4
         },
         "top5": 20,
-        "avg_pts": 6.8,
-        "avg_pos": 4.3,
+        "avg_pts": 6.6,
+        "avg_pos": 4.6,
         "best_single": 10,
         "best_pos": 1,
         "dropped": 0,
@@ -34060,22 +34604,27 @@
             "r": "Season 4 Round 11",
             "p": 7,
             "pos": 4
+          },
+          {
+            "r": "Season 4 Round 12",
+            "p": 0,
+            "pos": 11
           }
         ],
         "rank": 2
       },
       {
         "name": "Lexer",
-        "points": 138,
-        "points_all": 138,
-        "rounds": 25,
+        "points": 144,
+        "points_all": 144,
+        "rounds": 26,
         "wins": 1,
         "podiums": {
           "gold": 1,
           "silver": 4,
           "bronze": 2
         },
-        "top5": 12,
+        "top5": 13,
         "avg_pts": 5.5,
         "avg_pos": 6.0,
         "best_single": 10,
@@ -34206,9 +34755,150 @@
             "r": "Season 4 Round 11",
             "p": 9,
             "pos": 2
+          },
+          {
+            "r": "Season 4 Round 12",
+            "p": 6,
+            "pos": 5
           }
         ],
         "rank": 3
+      },
+      {
+        "name": "Quickracer10",
+        "points": 123,
+        "points_all": 123,
+        "rounds": 23,
+        "wins": 3,
+        "podiums": {
+          "gold": 3,
+          "silver": 2,
+          "bronze": 3
+        },
+        "top5": 13,
+        "avg_pts": 5.3,
+        "avg_pos": 7.3,
+        "best_single": 10,
+        "best_pos": 1,
+        "dropped": 0,
+        "history": [
+          {
+            "r": "Season 3 Round 1",
+            "p": 10,
+            "pos": 1
+          },
+          {
+            "r": "Season 3 Round 2",
+            "p": 4,
+            "pos": 7
+          },
+          {
+            "r": "Season 3 Round 3",
+            "p": 8,
+            "pos": 3
+          },
+          {
+            "r": "Season 3 Round 4",
+            "p": 6,
+            "pos": 5
+          },
+          {
+            "r": "Season 3 Round 6",
+            "p": 10,
+            "pos": 1
+          },
+          {
+            "r": "Season 3 Round 8",
+            "p": 1,
+            "pos": 10
+          },
+          {
+            "r": "Season 3 Round 9",
+            "p": 5,
+            "pos": 6
+          },
+          {
+            "r": "Season 3 Round 13",
+            "p": 0,
+            "pos": 13
+          },
+          {
+            "r": "Season 3 Round 15",
+            "p": 6,
+            "pos": 5
+          },
+          {
+            "r": "Season 3 Round 16",
+            "p": 9,
+            "pos": 2
+          },
+          {
+            "r": "Season 3 Round 17",
+            "p": 6,
+            "pos": 5
+          },
+          {
+            "r": "Season 3 Round 20",
+            "p": 5,
+            "pos": 6
+          },
+          {
+            "r": "Season 4 Round 1",
+            "p": 0,
+            "pos": 25
+          },
+          {
+            "r": "Season 4 Round 2",
+            "p": 0,
+            "pos": 18
+          },
+          {
+            "r": "Season 4 Round 3",
+            "p": 7,
+            "pos": 4
+          },
+          {
+            "r": "Season 4 Round 4",
+            "p": 6,
+            "pos": 5
+          },
+          {
+            "r": "Season 4 Round 5",
+            "p": 8,
+            "pos": 3
+          },
+          {
+            "r": "Season 4 Round 6",
+            "p": 0,
+            "pos": 27
+          },
+          {
+            "r": "Season 4 Round 7",
+            "p": 2,
+            "pos": 9
+          },
+          {
+            "r": "Season 4 Round 8",
+            "p": 3,
+            "pos": 8
+          },
+          {
+            "r": "Season 4 Round 9",
+            "p": 10,
+            "pos": 1
+          },
+          {
+            "r": "Season 4 Round 10",
+            "p": 9,
+            "pos": 2
+          },
+          {
+            "r": "Season 4 Round 12",
+            "p": 8,
+            "pos": 3
+          }
+        ],
+        "rank": 4
       },
       {
         "name": "RoundNzt",
@@ -34324,137 +35014,6 @@
             "pos": 1
           }
         ],
-        "rank": 4
-      },
-      {
-        "name": "Quickracer10",
-        "points": 115,
-        "points_all": 115,
-        "rounds": 22,
-        "wins": 3,
-        "podiums": {
-          "gold": 3,
-          "silver": 2,
-          "bronze": 2
-        },
-        "top5": 12,
-        "avg_pts": 5.2,
-        "avg_pos": 7.5,
-        "best_single": 10,
-        "best_pos": 1,
-        "dropped": 0,
-        "history": [
-          {
-            "r": "Season 3 Round 1",
-            "p": 10,
-            "pos": 1
-          },
-          {
-            "r": "Season 3 Round 2",
-            "p": 4,
-            "pos": 7
-          },
-          {
-            "r": "Season 3 Round 3",
-            "p": 8,
-            "pos": 3
-          },
-          {
-            "r": "Season 3 Round 4",
-            "p": 6,
-            "pos": 5
-          },
-          {
-            "r": "Season 3 Round 6",
-            "p": 10,
-            "pos": 1
-          },
-          {
-            "r": "Season 3 Round 8",
-            "p": 1,
-            "pos": 10
-          },
-          {
-            "r": "Season 3 Round 9",
-            "p": 5,
-            "pos": 6
-          },
-          {
-            "r": "Season 3 Round 13",
-            "p": 0,
-            "pos": 13
-          },
-          {
-            "r": "Season 3 Round 15",
-            "p": 6,
-            "pos": 5
-          },
-          {
-            "r": "Season 3 Round 16",
-            "p": 9,
-            "pos": 2
-          },
-          {
-            "r": "Season 3 Round 17",
-            "p": 6,
-            "pos": 5
-          },
-          {
-            "r": "Season 3 Round 20",
-            "p": 5,
-            "pos": 6
-          },
-          {
-            "r": "Season 4 Round 1",
-            "p": 0,
-            "pos": 25
-          },
-          {
-            "r": "Season 4 Round 2",
-            "p": 0,
-            "pos": 18
-          },
-          {
-            "r": "Season 4 Round 3",
-            "p": 7,
-            "pos": 4
-          },
-          {
-            "r": "Season 4 Round 4",
-            "p": 6,
-            "pos": 5
-          },
-          {
-            "r": "Season 4 Round 5",
-            "p": 8,
-            "pos": 3
-          },
-          {
-            "r": "Season 4 Round 6",
-            "p": 0,
-            "pos": 27
-          },
-          {
-            "r": "Season 4 Round 7",
-            "p": 2,
-            "pos": 9
-          },
-          {
-            "r": "Season 4 Round 8",
-            "p": 3,
-            "pos": 8
-          },
-          {
-            "r": "Season 4 Round 9",
-            "p": 10,
-            "pos": 1
-          },
-          {
-            "r": "Season 4 Round 10",
-            "p": 9,
-            "pos": 2
-          }
-        ],
         "rank": 5
       },
       {
@@ -34550,9 +35109,9 @@
       },
       {
         "name": "Sterben",
-        "points": 88,
-        "points_all": 88,
-        "rounds": 17,
+        "points": 93,
+        "points_all": 93,
+        "rounds": 18,
         "wins": 0,
         "podiums": {
           "gold": 0,
@@ -34650,6 +35209,11 @@
             "r": "Season 4 Round 11",
             "p": 8,
             "pos": 3
+          },
+          {
+            "r": "Season 4 Round 12",
+            "p": 5,
+            "pos": 6
           }
         ],
         "rank": 7
@@ -34746,6 +35310,57 @@
         "rank": 8
       },
       {
+        "name": "Kernkob",
+        "points": 42,
+        "points_all": 42,
+        "rounds": 6,
+        "wins": 2,
+        "podiums": {
+          "gold": 2,
+          "silver": 2,
+          "bronze": 0
+        },
+        "top5": 4,
+        "avg_pts": 7.0,
+        "avg_pos": 6.8,
+        "best_single": 10,
+        "best_pos": 1,
+        "dropped": 0,
+        "history": [
+          {
+            "r": "Season 4 Round 1",
+            "p": 10,
+            "pos": 1
+          },
+          {
+            "r": "Season 4 Round 5",
+            "p": 9,
+            "pos": 2
+          },
+          {
+            "r": "Season 4 Round 9",
+            "p": 9,
+            "pos": 2
+          },
+          {
+            "r": "Season 4 Round 10",
+            "p": 0,
+            "pos": 28
+          },
+          {
+            "r": "Season 4 Round 11",
+            "p": 4,
+            "pos": 7
+          },
+          {
+            "r": "Season 4 Round 12",
+            "p": 10,
+            "pos": 1
+          }
+        ],
+        "rank": 9
+      },
+      {
         "name": "Minkus",
         "points": 40,
         "points_all": 40,
@@ -34824,7 +35439,7 @@
             "pos": 8
           }
         ],
-        "rank": 9
+        "rank": 10
       },
       {
         "name": "LKat",
@@ -34920,7 +35535,7 @@
             "pos": 28
           }
         ],
-        "rank": 10
+        "rank": 11
       },
       {
         "name": "ping",
@@ -35001,7 +35616,7 @@
             "pos": 16
           }
         ],
-        "rank": 11
+        "rank": 12
       },
       {
         "name": "Tommygaming",
@@ -35053,52 +35668,6 @@
           },
           {
             "r": "Season 4 Round 7",
-            "p": 4,
-            "pos": 7
-          }
-        ],
-        "rank": 12
-      },
-      {
-        "name": "Kernkob",
-        "points": 32,
-        "points_all": 32,
-        "rounds": 5,
-        "wins": 1,
-        "podiums": {
-          "gold": 1,
-          "silver": 2,
-          "bronze": 0
-        },
-        "top5": 3,
-        "avg_pts": 6.4,
-        "avg_pos": 8.0,
-        "best_single": 10,
-        "best_pos": 1,
-        "dropped": 0,
-        "history": [
-          {
-            "r": "Season 4 Round 1",
-            "p": 10,
-            "pos": 1
-          },
-          {
-            "r": "Season 4 Round 5",
-            "p": 9,
-            "pos": 2
-          },
-          {
-            "r": "Season 4 Round 9",
-            "p": 9,
-            "pos": 2
-          },
-          {
-            "r": "Season 4 Round 10",
-            "p": 0,
-            "pos": 28
-          },
-          {
-            "r": "Season 4 Round 11",
             "p": 4,
             "pos": 7
           }
@@ -35236,7 +35805,7 @@
         "name": "Azalea",
         "points": 26,
         "points_all": 26,
-        "rounds": 8,
+        "rounds": 9,
         "wins": 0,
         "podiums": {
           "gold": 0,
@@ -35244,8 +35813,8 @@
           "bronze": 1
         },
         "top5": 3,
-        "avg_pts": 3.2,
-        "avg_pos": 9.2,
+        "avg_pts": 2.9,
+        "avg_pos": 10.9,
         "best_single": 8,
         "best_pos": 3,
         "dropped": 0,
@@ -35289,6 +35858,11 @@
             "r": "Season 4 Round 11",
             "p": 0,
             "pos": 15
+          },
+          {
+            "r": "Season 4 Round 12",
+            "p": 0,
+            "pos": 24
           }
         ],
         "rank": 16
@@ -35297,7 +35871,7 @@
         "name": "icRS",
         "points": 26,
         "points_all": 26,
-        "rounds": 17,
+        "rounds": 18,
         "wins": 0,
         "podiums": {
           "gold": 0,
@@ -35305,8 +35879,8 @@
           "bronze": 0
         },
         "top5": 1,
-        "avg_pts": 1.5,
-        "avg_pos": 11.8,
+        "avg_pts": 1.4,
+        "avg_pos": 11.9,
         "best_single": 6,
         "best_pos": 5,
         "dropped": 0,
@@ -35395,6 +35969,11 @@
             "r": "Season 4 Round 11",
             "p": 2,
             "pos": 9
+          },
+          {
+            "r": "Season 4 Round 12",
+            "p": 0,
+            "pos": 14
           }
         ],
         "rank": 17
@@ -35796,6 +36375,112 @@
         "rank": 23
       },
       {
+        "name": "brrryy",
+        "points": 18,
+        "points_all": 18,
+        "rounds": 17,
+        "wins": 0,
+        "podiums": {
+          "gold": 0,
+          "silver": 0,
+          "bronze": 0
+        },
+        "top5": 1,
+        "avg_pts": 1.1,
+        "avg_pos": 13.4,
+        "best_single": 7,
+        "best_pos": 4,
+        "dropped": 0,
+        "history": [
+          {
+            "r": "Season 3 Round 2",
+            "p": 3,
+            "pos": 8
+          },
+          {
+            "r": "Season 3 Round 3",
+            "p": 2,
+            "pos": 9
+          },
+          {
+            "r": "Season 3 Round 5",
+            "p": 3,
+            "pos": 8
+          },
+          {
+            "r": "Season 3 Round 9",
+            "p": 0,
+            "pos": 13
+          },
+          {
+            "r": "Season 3 Round 10",
+            "p": 0,
+            "pos": 26
+          },
+          {
+            "r": "Season 3 Round 12",
+            "p": 1,
+            "pos": 10
+          },
+          {
+            "r": "Season 3 Round 13",
+            "p": 0,
+            "pos": 19
+          },
+          {
+            "r": "Season 3 Round 17",
+            "p": 0,
+            "pos": 13
+          },
+          {
+            "r": "Season 3 Round 20",
+            "p": 0,
+            "pos": 14
+          },
+          {
+            "r": "Season 4 Round 1",
+            "p": 2,
+            "pos": 9
+          },
+          {
+            "r": "Season 4 Round 3",
+            "p": 0,
+            "pos": 18
+          },
+          {
+            "r": "Season 4 Round 5",
+            "p": 0,
+            "pos": 13
+          },
+          {
+            "r": "Season 4 Round 6",
+            "p": 0,
+            "pos": 13
+          },
+          {
+            "r": "Season 4 Round 7",
+            "p": 0,
+            "pos": 18
+          },
+          {
+            "r": "Season 4 Round 10",
+            "p": 0,
+            "pos": 11
+          },
+          {
+            "r": "Season 4 Round 11",
+            "p": 0,
+            "pos": 22
+          },
+          {
+            "r": "Season 4 Round 12",
+            "p": 7,
+            "pos": 4
+          }
+        ],
+        "rank": 24
+      },
+      {
         "name": "Sandals",
         "points": 16,
         "points_all": 16,
@@ -35824,7 +36509,7 @@
             "pos": 3
           }
         ],
-        "rank": 24
+        "rank": 25
       },
       {
         "name": "Gimpel",
@@ -35950,7 +36635,7 @@
             "pos": 12
           }
         ],
-        "rank": 25
+        "rank": 26
       },
       {
         "name": "An Actual g00se",
@@ -35981,13 +36666,13 @@
             "pos": 5
           }
         ],
-        "rank": 26
+        "rank": 27
       },
       {
-        "name": "Noxitu",
+        "name": "Matic_D",
         "points": 12,
         "points_all": 12,
-        "rounds": 22,
+        "rounds": 26,
         "wins": 0,
         "podiums": {
           "gold": 0,
@@ -35997,304 +36682,6 @@
         "top5": 0,
         "avg_pts": 0.5,
         "avg_pos": 17.0,
-        "best_single": 3,
-        "best_pos": 8,
-        "dropped": 0,
-        "history": [
-          {
-            "r": "Season 3 Round 5",
-            "p": 2,
-            "pos": 9
-          },
-          {
-            "r": "Season 3 Round 6",
-            "p": 0,
-            "pos": 24
-          },
-          {
-            "r": "Season 3 Round 8",
-            "p": 0,
-            "pos": 15
-          },
-          {
-            "r": "Season 3 Round 9",
-            "p": 0,
-            "pos": 19
-          },
-          {
-            "r": "Season 3 Round 10",
-            "p": 2,
-            "pos": 9
-          },
-          {
-            "r": "Season 3 Round 12",
-            "p": 2,
-            "pos": 9
-          },
-          {
-            "r": "Season 3 Round 14",
-            "p": 3,
-            "pos": 8
-          },
-          {
-            "r": "Season 3 Round 15",
-            "p": 0,
-            "pos": 15
-          },
-          {
-            "r": "Season 3 Round 16",
-            "p": 0,
-            "pos": 13
-          },
-          {
-            "r": "Season 3 Round 17",
-            "p": 0,
-            "pos": 29
-          },
-          {
-            "r": "Season 3 Round 18",
-            "p": 0,
-            "pos": 15
-          },
-          {
-            "r": "Season 3 Round 19",
-            "p": 3,
-            "pos": 8
-          },
-          {
-            "r": "Season 3 Round 20",
-            "p": 0,
-            "pos": 26
-          },
-          {
-            "r": "Season 4 Round 1",
-            "p": 0,
-            "pos": 22
-          },
-          {
-            "r": "Season 4 Round 2",
-            "p": 0,
-            "pos": 28
-          },
-          {
-            "r": "Season 4 Round 3",
-            "p": 0,
-            "pos": 17
-          },
-          {
-            "r": "Season 4 Round 4",
-            "p": 0,
-            "pos": 27
-          },
-          {
-            "r": "Season 4 Round 5",
-            "p": 0,
-            "pos": 11
-          },
-          {
-            "r": "Season 4 Round 6",
-            "p": 0,
-            "pos": 17
-          },
-          {
-            "r": "Season 4 Round 8",
-            "p": 0,
-            "pos": 16
-          },
-          {
-            "r": "Season 4 Round 10",
-            "p": 0,
-            "pos": 27
-          },
-          {
-            "r": "Season 4 Round 11",
-            "p": 0,
-            "pos": 11
-          }
-        ],
-        "rank": 27
-      },
-      {
-        "name": "gilgool",
-        "points": 11,
-        "points_all": 11,
-        "rounds": 9,
-        "wins": 0,
-        "podiums": {
-          "gold": 0,
-          "silver": 0,
-          "bronze": 0
-        },
-        "top5": 1,
-        "avg_pts": 1.2,
-        "avg_pos": 17.3,
-        "best_single": 6,
-        "best_pos": 5,
-        "dropped": 0,
-        "history": [
-          {
-            "r": "Season 3 Round 1",
-            "p": 5,
-            "pos": 6
-          },
-          {
-            "r": "Season 3 Round 5",
-            "p": 0,
-            "pos": 14
-          },
-          {
-            "r": "Season 3 Round 6",
-            "p": 0,
-            "pos": 20
-          },
-          {
-            "r": "Season 4 Round 1",
-            "p": 0,
-            "pos": 21
-          },
-          {
-            "r": "Season 4 Round 2",
-            "p": 6,
-            "pos": 5
-          },
-          {
-            "r": "Season 4 Round 3",
-            "p": 0,
-            "pos": 13
-          },
-          {
-            "r": "Season 4 Round 7",
-            "p": 0,
-            "pos": 24
-          },
-          {
-            "r": "Season 4 Round 10",
-            "p": 0,
-            "pos": 26
-          },
-          {
-            "r": "Season 4 Round 11",
-            "p": 0,
-            "pos": 27
-          }
-        ],
-        "rank": 28
-      },
-      {
-        "name": "brrryy",
-        "points": 11,
-        "points_all": 11,
-        "rounds": 16,
-        "wins": 0,
-        "podiums": {
-          "gold": 0,
-          "silver": 0,
-          "bronze": 0
-        },
-        "top5": 0,
-        "avg_pts": 0.7,
-        "avg_pos": 14.0,
-        "best_single": 3,
-        "best_pos": 8,
-        "dropped": 0,
-        "history": [
-          {
-            "r": "Season 3 Round 2",
-            "p": 3,
-            "pos": 8
-          },
-          {
-            "r": "Season 3 Round 3",
-            "p": 2,
-            "pos": 9
-          },
-          {
-            "r": "Season 3 Round 5",
-            "p": 3,
-            "pos": 8
-          },
-          {
-            "r": "Season 3 Round 9",
-            "p": 0,
-            "pos": 13
-          },
-          {
-            "r": "Season 3 Round 10",
-            "p": 0,
-            "pos": 26
-          },
-          {
-            "r": "Season 3 Round 12",
-            "p": 1,
-            "pos": 10
-          },
-          {
-            "r": "Season 3 Round 13",
-            "p": 0,
-            "pos": 19
-          },
-          {
-            "r": "Season 3 Round 17",
-            "p": 0,
-            "pos": 13
-          },
-          {
-            "r": "Season 3 Round 20",
-            "p": 0,
-            "pos": 14
-          },
-          {
-            "r": "Season 4 Round 1",
-            "p": 2,
-            "pos": 9
-          },
-          {
-            "r": "Season 4 Round 3",
-            "p": 0,
-            "pos": 18
-          },
-          {
-            "r": "Season 4 Round 5",
-            "p": 0,
-            "pos": 13
-          },
-          {
-            "r": "Season 4 Round 6",
-            "p": 0,
-            "pos": 13
-          },
-          {
-            "r": "Season 4 Round 7",
-            "p": 0,
-            "pos": 18
-          },
-          {
-            "r": "Season 4 Round 10",
-            "p": 0,
-            "pos": 11
-          },
-          {
-            "r": "Season 4 Round 11",
-            "p": 0,
-            "pos": 22
-          }
-        ],
-        "rank": 29
-      },
-      {
-        "name": "Matic_D",
-        "points": 11,
-        "points_all": 11,
-        "rounds": 25,
-        "wins": 0,
-        "podiums": {
-          "gold": 0,
-          "silver": 0,
-          "bronze": 0
-        },
-        "top5": 0,
-        "avg_pts": 0.4,
-        "avg_pos": 17.2,
         "best_single": 5,
         "best_pos": 6,
         "dropped": 0,
@@ -36423,6 +36810,213 @@
             "r": "Season 4 Round 11",
             "p": 0,
             "pos": 18
+          },
+          {
+            "r": "Season 4 Round 12",
+            "p": 1,
+            "pos": 10
+          }
+        ],
+        "rank": 28
+      },
+      {
+        "name": "Noxitu",
+        "points": 12,
+        "points_all": 12,
+        "rounds": 23,
+        "wins": 0,
+        "podiums": {
+          "gold": 0,
+          "silver": 0,
+          "bronze": 0
+        },
+        "top5": 0,
+        "avg_pts": 0.5,
+        "avg_pos": 17.2,
+        "best_single": 3,
+        "best_pos": 8,
+        "dropped": 0,
+        "history": [
+          {
+            "r": "Season 3 Round 5",
+            "p": 2,
+            "pos": 9
+          },
+          {
+            "r": "Season 3 Round 6",
+            "p": 0,
+            "pos": 24
+          },
+          {
+            "r": "Season 3 Round 8",
+            "p": 0,
+            "pos": 15
+          },
+          {
+            "r": "Season 3 Round 9",
+            "p": 0,
+            "pos": 19
+          },
+          {
+            "r": "Season 3 Round 10",
+            "p": 2,
+            "pos": 9
+          },
+          {
+            "r": "Season 3 Round 12",
+            "p": 2,
+            "pos": 9
+          },
+          {
+            "r": "Season 3 Round 14",
+            "p": 3,
+            "pos": 8
+          },
+          {
+            "r": "Season 3 Round 15",
+            "p": 0,
+            "pos": 15
+          },
+          {
+            "r": "Season 3 Round 16",
+            "p": 0,
+            "pos": 13
+          },
+          {
+            "r": "Season 3 Round 17",
+            "p": 0,
+            "pos": 29
+          },
+          {
+            "r": "Season 3 Round 18",
+            "p": 0,
+            "pos": 15
+          },
+          {
+            "r": "Season 3 Round 19",
+            "p": 3,
+            "pos": 8
+          },
+          {
+            "r": "Season 3 Round 20",
+            "p": 0,
+            "pos": 26
+          },
+          {
+            "r": "Season 4 Round 1",
+            "p": 0,
+            "pos": 22
+          },
+          {
+            "r": "Season 4 Round 2",
+            "p": 0,
+            "pos": 28
+          },
+          {
+            "r": "Season 4 Round 3",
+            "p": 0,
+            "pos": 17
+          },
+          {
+            "r": "Season 4 Round 4",
+            "p": 0,
+            "pos": 27
+          },
+          {
+            "r": "Season 4 Round 5",
+            "p": 0,
+            "pos": 11
+          },
+          {
+            "r": "Season 4 Round 6",
+            "p": 0,
+            "pos": 17
+          },
+          {
+            "r": "Season 4 Round 8",
+            "p": 0,
+            "pos": 16
+          },
+          {
+            "r": "Season 4 Round 10",
+            "p": 0,
+            "pos": 27
+          },
+          {
+            "r": "Season 4 Round 11",
+            "p": 0,
+            "pos": 11
+          },
+          {
+            "r": "Season 4 Round 12",
+            "p": 0,
+            "pos": 21
+          }
+        ],
+        "rank": 29
+      },
+      {
+        "name": "gilgool",
+        "points": 11,
+        "points_all": 11,
+        "rounds": 9,
+        "wins": 0,
+        "podiums": {
+          "gold": 0,
+          "silver": 0,
+          "bronze": 0
+        },
+        "top5": 1,
+        "avg_pts": 1.2,
+        "avg_pos": 17.3,
+        "best_single": 6,
+        "best_pos": 5,
+        "dropped": 0,
+        "history": [
+          {
+            "r": "Season 3 Round 1",
+            "p": 5,
+            "pos": 6
+          },
+          {
+            "r": "Season 3 Round 5",
+            "p": 0,
+            "pos": 14
+          },
+          {
+            "r": "Season 3 Round 6",
+            "p": 0,
+            "pos": 20
+          },
+          {
+            "r": "Season 4 Round 1",
+            "p": 0,
+            "pos": 21
+          },
+          {
+            "r": "Season 4 Round 2",
+            "p": 6,
+            "pos": 5
+          },
+          {
+            "r": "Season 4 Round 3",
+            "p": 0,
+            "pos": 13
+          },
+          {
+            "r": "Season 4 Round 7",
+            "p": 0,
+            "pos": 24
+          },
+          {
+            "r": "Season 4 Round 10",
+            "p": 0,
+            "pos": 26
+          },
+          {
+            "r": "Season 4 Round 11",
+            "p": 0,
+            "pos": 27
           }
         ],
         "rank": 30
@@ -36555,178 +37149,10 @@
         "rank": 32
       },
       {
-        "name": "rtube",
-        "points": 8,
-        "points_all": 8,
-        "rounds": 4,
-        "wins": 0,
-        "podiums": {
-          "gold": 0,
-          "silver": 0,
-          "bronze": 0
-        },
-        "top5": 1,
-        "avg_pts": 2.0,
-        "avg_pos": 19.2,
-        "best_single": 6,
-        "best_pos": 5,
-        "dropped": 0,
-        "history": [
-          {
-            "r": "Season 3 Round 9",
-            "p": 0,
-            "pos": 25
-          },
-          {
-            "r": "Season 3 Round 12",
-            "p": 6,
-            "pos": 5
-          },
-          {
-            "r": "Season 4 Round 7",
-            "p": 0,
-            "pos": 38
-          },
-          {
-            "r": "Season 4 Round 8",
-            "p": 2,
-            "pos": 9
-          }
-        ],
-        "rank": 33
-      },
-      {
-        "name": "Hi Im Yolo",
-        "points": 8,
-        "points_all": 8,
-        "rounds": 14,
-        "wins": 0,
-        "podiums": {
-          "gold": 0,
-          "silver": 0,
-          "bronze": 0
-        },
-        "top5": 0,
-        "avg_pts": 0.6,
-        "avg_pos": 15.4,
-        "best_single": 2,
-        "best_pos": 9,
-        "dropped": 0,
-        "history": [
-          {
-            "r": "Season 3 Round 2",
-            "p": 2,
-            "pos": 9
-          },
-          {
-            "r": "Season 3 Round 5",
-            "p": 0,
-            "pos": 30
-          },
-          {
-            "r": "Season 3 Round 6",
-            "p": 2,
-            "pos": 9
-          },
-          {
-            "r": "Season 3 Round 8",
-            "p": 2,
-            "pos": 9
-          },
-          {
-            "r": "Season 3 Round 10",
-            "p": 0,
-            "pos": 15
-          },
-          {
-            "r": "Season 3 Round 13",
-            "p": 1,
-            "pos": 10
-          },
-          {
-            "r": "Season 3 Round 15",
-            "p": 0,
-            "pos": 13
-          },
-          {
-            "r": "Season 3 Round 16",
-            "p": 1,
-            "pos": 10
-          },
-          {
-            "r": "Season 3 Round 17",
-            "p": 0,
-            "pos": 32
-          },
-          {
-            "r": "Season 3 Round 18",
-            "p": 0,
-            "pos": 11
-          },
-          {
-            "r": "Season 3 Round 20",
-            "p": 0,
-            "pos": 12
-          },
-          {
-            "r": "Season 4 Round 7",
-            "p": 0,
-            "pos": 13
-          },
-          {
-            "r": "Season 4 Round 9",
-            "p": 0,
-            "pos": 21
-          },
-          {
-            "r": "Season 4 Round 11",
-            "p": 0,
-            "pos": 21
-          }
-        ],
-        "rank": 34
-      },
-      {
-        "name": "Heart-TGV",
-        "points": 6,
-        "points_all": 6,
-        "rounds": 3,
-        "wins": 0,
-        "podiums": {
-          "gold": 0,
-          "silver": 0,
-          "bronze": 0
-        },
-        "top5": 1,
-        "avg_pts": 2.0,
-        "avg_pos": 11.3,
-        "best_single": 6,
-        "best_pos": 5,
-        "dropped": 0,
-        "history": [
-          {
-            "r": "Season 3 Round 8",
-            "p": 0,
-            "pos": 12
-          },
-          {
-            "r": "Season 3 Round 9",
-            "p": 0,
-            "pos": 17
-          },
-          {
-            "r": "Season 3 Round 16",
-            "p": 6,
-            "pos": 5
-          }
-        ],
-        "rank": 35
-      },
-      {
         "name": "K410K3N",
-        "points": 6,
-        "points_all": 6,
-        "rounds": 16,
+        "points": 9,
+        "points_all": 9,
+        "rounds": 17,
         "wins": 0,
         "podiums": {
           "gold": 0,
@@ -36734,8 +37160,8 @@
           "bronze": 0
         },
         "top5": 0,
-        "avg_pts": 0.4,
-        "avg_pos": 20.1,
+        "avg_pts": 0.5,
+        "avg_pos": 19.4,
         "best_single": 4,
         "best_pos": 7,
         "dropped": 0,
@@ -36819,6 +37245,189 @@
             "r": "Season 4 Round 10",
             "p": 0,
             "pos": 15
+          },
+          {
+            "r": "Season 4 Round 12",
+            "p": 3,
+            "pos": 8
+          }
+        ],
+        "rank": 33
+      },
+      {
+        "name": "rtube",
+        "points": 8,
+        "points_all": 8,
+        "rounds": 4,
+        "wins": 0,
+        "podiums": {
+          "gold": 0,
+          "silver": 0,
+          "bronze": 0
+        },
+        "top5": 1,
+        "avg_pts": 2.0,
+        "avg_pos": 19.2,
+        "best_single": 6,
+        "best_pos": 5,
+        "dropped": 0,
+        "history": [
+          {
+            "r": "Season 3 Round 9",
+            "p": 0,
+            "pos": 25
+          },
+          {
+            "r": "Season 3 Round 12",
+            "p": 6,
+            "pos": 5
+          },
+          {
+            "r": "Season 4 Round 7",
+            "p": 0,
+            "pos": 38
+          },
+          {
+            "r": "Season 4 Round 8",
+            "p": 2,
+            "pos": 9
+          }
+        ],
+        "rank": 34
+      },
+      {
+        "name": "Hi Im Yolo",
+        "points": 8,
+        "points_all": 8,
+        "rounds": 15,
+        "wins": 0,
+        "podiums": {
+          "gold": 0,
+          "silver": 0,
+          "bronze": 0
+        },
+        "top5": 0,
+        "avg_pts": 0.5,
+        "avg_pos": 15.3,
+        "best_single": 2,
+        "best_pos": 9,
+        "dropped": 0,
+        "history": [
+          {
+            "r": "Season 3 Round 2",
+            "p": 2,
+            "pos": 9
+          },
+          {
+            "r": "Season 3 Round 5",
+            "p": 0,
+            "pos": 30
+          },
+          {
+            "r": "Season 3 Round 6",
+            "p": 2,
+            "pos": 9
+          },
+          {
+            "r": "Season 3 Round 8",
+            "p": 2,
+            "pos": 9
+          },
+          {
+            "r": "Season 3 Round 10",
+            "p": 0,
+            "pos": 15
+          },
+          {
+            "r": "Season 3 Round 13",
+            "p": 1,
+            "pos": 10
+          },
+          {
+            "r": "Season 3 Round 15",
+            "p": 0,
+            "pos": 13
+          },
+          {
+            "r": "Season 3 Round 16",
+            "p": 1,
+            "pos": 10
+          },
+          {
+            "r": "Season 3 Round 17",
+            "p": 0,
+            "pos": 32
+          },
+          {
+            "r": "Season 3 Round 18",
+            "p": 0,
+            "pos": 11
+          },
+          {
+            "r": "Season 3 Round 20",
+            "p": 0,
+            "pos": 12
+          },
+          {
+            "r": "Season 4 Round 7",
+            "p": 0,
+            "pos": 13
+          },
+          {
+            "r": "Season 4 Round 9",
+            "p": 0,
+            "pos": 21
+          },
+          {
+            "r": "Season 4 Round 11",
+            "p": 0,
+            "pos": 21
+          },
+          {
+            "r": "Season 4 Round 12",
+            "p": 0,
+            "pos": 14
+          }
+        ],
+        "rank": 35
+      },
+      {
+        "name": "Heart-TGV",
+        "points": 6,
+        "points_all": 6,
+        "rounds": 4,
+        "wins": 0,
+        "podiums": {
+          "gold": 0,
+          "silver": 0,
+          "bronze": 0
+        },
+        "top5": 1,
+        "avg_pts": 1.5,
+        "avg_pos": 12.8,
+        "best_single": 6,
+        "best_pos": 5,
+        "dropped": 0,
+        "history": [
+          {
+            "r": "Season 3 Round 8",
+            "p": 0,
+            "pos": 12
+          },
+          {
+            "r": "Season 3 Round 9",
+            "p": 0,
+            "pos": 17
+          },
+          {
+            "r": "Season 3 Round 16",
+            "p": 6,
+            "pos": 5
+          },
+          {
+            "r": "Season 4 Round 11",
+            "p": 0,
+            "pos": 17
           }
         ],
         "rank": 36
@@ -37039,6 +37648,52 @@
         "rank": 41
       },
       {
+        "name": "DeiRex",
+        "points": 5,
+        "points_all": 5,
+        "rounds": 5,
+        "wins": 0,
+        "podiums": {
+          "gold": 0,
+          "silver": 0,
+          "bronze": 0
+        },
+        "top5": 0,
+        "avg_pts": 1.0,
+        "avg_pos": 17.2,
+        "best_single": 4,
+        "best_pos": 7,
+        "dropped": 0,
+        "history": [
+          {
+            "r": "Season 4 Round 2",
+            "p": 0,
+            "pos": 19
+          },
+          {
+            "r": "Season 4 Round 3",
+            "p": 0,
+            "pos": 26
+          },
+          {
+            "r": "Season 4 Round 5",
+            "p": 1,
+            "pos": 10
+          },
+          {
+            "r": "Season 4 Round 11",
+            "p": 0,
+            "pos": 24
+          },
+          {
+            "r": "Season 4 Round 12",
+            "p": 4,
+            "pos": 7
+          }
+        ],
+        "rank": 42
+      },
+      {
         "name": "redal",
         "points": 5,
         "points_all": 5,
@@ -37097,137 +37752,13 @@
             "pos": 13
           }
         ],
-        "rank": 42
-      },
-      {
-        "name": "Clowny",
-        "points": 4,
-        "points_all": 4,
-        "rounds": 1,
-        "wins": 0,
-        "podiums": {
-          "gold": 0,
-          "silver": 0,
-          "bronze": 0
-        },
-        "top5": 0,
-        "avg_pts": 4.0,
-        "avg_pos": 7.0,
-        "best_single": 4,
-        "best_pos": 7,
-        "dropped": 0,
-        "history": [
-          {
-            "r": "Season 3 Round 9",
-            "p": 4,
-            "pos": 7
-          }
-        ],
         "rank": 43
       },
       {
-        "name": "Renergy",
-        "points": 4,
-        "points_all": 4,
-        "rounds": 1,
-        "wins": 0,
-        "podiums": {
-          "gold": 0,
-          "silver": 0,
-          "bronze": 0
-        },
-        "top5": 0,
-        "avg_pts": 4.0,
-        "avg_pos": 7.0,
-        "best_single": 4,
-        "best_pos": 7,
-        "dropped": 0,
-        "history": [
-          {
-            "r": "Season 3 Round 10",
-            "p": 4,
-            "pos": 7
-          }
-        ],
-        "rank": 44
-      },
-      {
-        "name": "St Nicholas",
-        "points": 4,
-        "points_all": 4,
-        "rounds": 3,
-        "wins": 0,
-        "podiums": {
-          "gold": 0,
-          "silver": 0,
-          "bronze": 0
-        },
-        "top5": 0,
-        "avg_pts": 1.3,
-        "avg_pos": 13.7,
-        "best_single": 3,
-        "best_pos": 8,
-        "dropped": 0,
-        "history": [
-          {
-            "r": "Season 3 Round 18",
-            "p": 1,
-            "pos": 10
-          },
-          {
-            "r": "Season 4 Round 3",
-            "p": 0,
-            "pos": 23
-          },
-          {
-            "r": "Season 4 Round 9",
-            "p": 3,
-            "pos": 8
-          }
-        ],
-        "rank": 45
-      },
-      {
-        "name": "Redstony",
-        "points": 3,
-        "points_all": 3,
-        "rounds": 3,
-        "wins": 0,
-        "podiums": {
-          "gold": 0,
-          "silver": 0,
-          "bronze": 0
-        },
-        "top5": 0,
-        "avg_pts": 1.0,
-        "avg_pos": 10.3,
-        "best_single": 3,
-        "best_pos": 8,
-        "dropped": 0,
-        "history": [
-          {
-            "r": "Season 3 Round 6",
-            "p": 3,
-            "pos": 8
-          },
-          {
-            "r": "Season 3 Round 12",
-            "p": 0,
-            "pos": 12
-          },
-          {
-            "r": "Season 4 Round 3",
-            "p": 0,
-            "pos": 11
-          }
-        ],
-        "rank": 46
-      },
-      {
         "name": "Six",
-        "points": 3,
-        "points_all": 3,
-        "rounds": 22,
+        "points": 5,
+        "points_all": 5,
+        "rounds": 23,
         "wins": 0,
         "podiums": {
           "gold": 0,
@@ -37235,8 +37766,8 @@
           "bronze": 0
         },
         "top5": 0,
-        "avg_pts": 0.1,
-        "avg_pos": 18.4,
+        "avg_pts": 0.2,
+        "avg_pos": 18.0,
         "best_single": 3,
         "best_pos": 8,
         "dropped": 0,
@@ -37350,9 +37881,138 @@
             "r": "Season 4 Round 11",
             "p": 0,
             "pos": 25
+          },
+          {
+            "r": "Season 4 Round 12",
+            "p": 2,
+            "pos": 9
+          }
+        ],
+        "rank": 44
+      },
+      {
+        "name": "Clowny",
+        "points": 4,
+        "points_all": 4,
+        "rounds": 1,
+        "wins": 0,
+        "podiums": {
+          "gold": 0,
+          "silver": 0,
+          "bronze": 0
+        },
+        "top5": 0,
+        "avg_pts": 4.0,
+        "avg_pos": 7.0,
+        "best_single": 4,
+        "best_pos": 7,
+        "dropped": 0,
+        "history": [
+          {
+            "r": "Season 3 Round 9",
+            "p": 4,
+            "pos": 7
+          }
+        ],
+        "rank": 45
+      },
+      {
+        "name": "Renergy",
+        "points": 4,
+        "points_all": 4,
+        "rounds": 1,
+        "wins": 0,
+        "podiums": {
+          "gold": 0,
+          "silver": 0,
+          "bronze": 0
+        },
+        "top5": 0,
+        "avg_pts": 4.0,
+        "avg_pos": 7.0,
+        "best_single": 4,
+        "best_pos": 7,
+        "dropped": 0,
+        "history": [
+          {
+            "r": "Season 3 Round 10",
+            "p": 4,
+            "pos": 7
+          }
+        ],
+        "rank": 46
+      },
+      {
+        "name": "St Nicholas",
+        "points": 4,
+        "points_all": 4,
+        "rounds": 3,
+        "wins": 0,
+        "podiums": {
+          "gold": 0,
+          "silver": 0,
+          "bronze": 0
+        },
+        "top5": 0,
+        "avg_pts": 1.3,
+        "avg_pos": 13.7,
+        "best_single": 3,
+        "best_pos": 8,
+        "dropped": 0,
+        "history": [
+          {
+            "r": "Season 3 Round 18",
+            "p": 1,
+            "pos": 10
+          },
+          {
+            "r": "Season 4 Round 3",
+            "p": 0,
+            "pos": 23
+          },
+          {
+            "r": "Season 4 Round 9",
+            "p": 3,
+            "pos": 8
           }
         ],
         "rank": 47
+      },
+      {
+        "name": "Redstony",
+        "points": 3,
+        "points_all": 3,
+        "rounds": 3,
+        "wins": 0,
+        "podiums": {
+          "gold": 0,
+          "silver": 0,
+          "bronze": 0
+        },
+        "top5": 0,
+        "avg_pts": 1.0,
+        "avg_pos": 10.3,
+        "best_single": 3,
+        "best_pos": 8,
+        "dropped": 0,
+        "history": [
+          {
+            "r": "Season 3 Round 6",
+            "p": 3,
+            "pos": 8
+          },
+          {
+            "r": "Season 3 Round 12",
+            "p": 0,
+            "pos": 12
+          },
+          {
+            "r": "Season 4 Round 3",
+            "p": 0,
+            "pos": 11
+          }
+        ],
+        "rank": 48
       },
       {
         "name": "GuAlexItar",
@@ -37378,7 +38038,7 @@
             "pos": 9
           }
         ],
-        "rank": 48
+        "rank": 49
       },
       {
         "name": "ferinine",
@@ -37409,7 +38069,7 @@
             "pos": 20
           }
         ],
-        "rank": 49
+        "rank": 50
       },
       {
         "name": "Murrl",
@@ -37445,7 +38105,7 @@
             "pos": 10
           }
         ],
-        "rank": 50
+        "rank": 51
       },
       {
         "name": "BB_Benji",
@@ -37481,7 +38141,7 @@
             "pos": 15
           }
         ],
-        "rank": 51
+        "rank": 52
       },
       {
         "name": "[EEN] Hang Chang-Pang",
@@ -37522,7 +38182,7 @@
             "pos": 9
           }
         ],
-        "rank": 52
+        "rank": 53
       },
       {
         "name": "wunderBarr",
@@ -37563,7 +38223,7 @@
             "pos": 13
           }
         ],
-        "rank": 53
+        "rank": 54
       },
       {
         "name": "M4rv",
@@ -37609,7 +38269,7 @@
             "pos": 23
           }
         ],
-        "rank": 54
+        "rank": 55
       },
       {
         "name": "R0nanC",
@@ -37675,13 +38335,13 @@
             "pos": 16
           }
         ],
-        "rank": 55
+        "rank": 56
       },
       {
         "name": "aizpun",
         "points": 2,
         "points_all": 2,
-        "rounds": 19,
+        "rounds": 20,
         "wins": 0,
         "podiums": {
           "gold": 0,
@@ -37690,7 +38350,7 @@
         },
         "top5": 0,
         "avg_pts": 0.1,
-        "avg_pos": 19.5,
+        "avg_pos": 19.2,
         "best_single": 2,
         "best_pos": 9,
         "dropped": 0,
@@ -37789,9 +38449,14 @@
             "r": "Season 4 Round 11",
             "p": 0,
             "pos": 19
+          },
+          {
+            "r": "Season 4 Round 12",
+            "p": 0,
+            "pos": 14
           }
         ],
-        "rank": 56
+        "rank": 57
       },
       {
         "name": "agix",
@@ -37817,7 +38482,7 @@
             "pos": 10
           }
         ],
-        "rank": 57
+        "rank": 58
       },
       {
         "name": "void",
@@ -37846,47 +38511,6 @@
             "r": "Season 3 Round 20",
             "p": 1,
             "pos": 10
-          }
-        ],
-        "rank": 58
-      },
-      {
-        "name": "DeiRex",
-        "points": 1,
-        "points_all": 1,
-        "rounds": 4,
-        "wins": 0,
-        "podiums": {
-          "gold": 0,
-          "silver": 0,
-          "bronze": 0
-        },
-        "top5": 0,
-        "avg_pts": 0.2,
-        "avg_pos": 19.8,
-        "best_single": 1,
-        "best_pos": 10,
-        "dropped": 0,
-        "history": [
-          {
-            "r": "Season 4 Round 2",
-            "p": 0,
-            "pos": 19
-          },
-          {
-            "r": "Season 4 Round 3",
-            "p": 0,
-            "pos": 26
-          },
-          {
-            "r": "Season 4 Round 5",
-            "p": 1,
-            "pos": 10
-          },
-          {
-            "r": "Season 4 Round 11",
-            "p": 0,
-            "pos": 24
           }
         ],
         "rank": 59
@@ -38281,7 +38905,7 @@
         "name": "Shinikage221",
         "points": 0,
         "points_all": 0,
-        "rounds": 16,
+        "rounds": 17,
         "wins": 0,
         "podiums": {
           "gold": 0,
@@ -38290,9 +38914,9 @@
         },
         "top5": 0,
         "avg_pts": 0.0,
-        "avg_pos": 26.5,
+        "avg_pos": 26.2,
         "best_single": 0,
-        "best_pos": 22,
+        "best_pos": 21,
         "dropped": 0,
         "history": [
           {
@@ -38374,6 +38998,11 @@
             "r": "Season 4 Round 11",
             "p": 0,
             "pos": 32
+          },
+          {
+            "r": "Season 4 Round 12",
+            "p": 0,
+            "pos": 21
           }
         ],
         "rank": 71
@@ -38413,7 +39042,7 @@
         "name": "Dartho Mas",
         "points": 0,
         "points_all": 0,
-        "rounds": 2,
+        "rounds": 3,
         "wins": 0,
         "podiums": {
           "gold": 0,
@@ -38422,9 +39051,9 @@
         },
         "top5": 0,
         "avg_pts": 0.0,
-        "avg_pos": 25.0,
+        "avg_pos": 21.0,
         "best_single": 0,
-        "best_pos": 23,
+        "best_pos": 13,
         "dropped": 0,
         "history": [
           {
@@ -38436,6 +39065,11 @@
             "r": "Season 3 Round 15",
             "p": 0,
             "pos": 23
+          },
+          {
+            "r": "Season 4 Round 12",
+            "p": 0,
+            "pos": 13
           }
         ],
         "rank": 73
@@ -38922,7 +39556,7 @@
         "name": "DragonShadow84290",
         "points": 0,
         "points_all": 0,
-        "rounds": 4,
+        "rounds": 5,
         "wins": 0,
         "podiums": {
           "gold": 0,
@@ -38931,9 +39565,9 @@
         },
         "top5": 0,
         "avg_pts": 0.0,
-        "avg_pos": 31.5,
+        "avg_pos": 30.0,
         "best_single": 0,
-        "best_pos": 25,
+        "best_pos": 24,
         "dropped": 0,
         "history": [
           {
@@ -38955,6 +39589,11 @@
             "r": "Season 4 Round 10",
             "p": 0,
             "pos": 35
+          },
+          {
+            "r": "Season 4 Round 12",
+            "p": 0,
+            "pos": 24
           }
         ],
         "rank": 87
@@ -40855,7 +41494,7 @@
         "name": "[MIB]Joe Beidl",
         "points": 0,
         "points_all": 0,
-        "rounds": 2,
+        "rounds": 3,
         "wins": 0,
         "podiums": {
           "gold": 0,
@@ -40864,7 +41503,7 @@
         },
         "top5": 0,
         "avg_pts": 0.0,
-        "avg_pos": 21.0,
+        "avg_pos": 20.0,
         "best_single": 0,
         "best_pos": 18,
         "dropped": 0,
@@ -40878,6 +41517,11 @@
             "r": "Season 4 Round 6",
             "p": 0,
             "pos": 24
+          },
+          {
+            "r": "Season 4 Round 12",
+            "p": 0,
+            "pos": 18
           }
         ],
         "rank": 150
@@ -41441,7 +42085,7 @@
         "name": "variableferret",
         "points": 0,
         "points_all": 0,
-        "rounds": 6,
+        "rounds": 7,
         "wins": 0,
         "podiums": {
           "gold": 0,
@@ -41450,9 +42094,9 @@
         },
         "top5": 0,
         "avg_pts": 0.0,
-        "avg_pos": 20.8,
+        "avg_pos": 19.6,
         "best_single": 0,
-        "best_pos": 16,
+        "best_pos": 12,
         "dropped": 0,
         "history": [
           {
@@ -41484,6 +42128,11 @@
             "r": "Season 4 Round 10",
             "p": 0,
             "pos": 16
+          },
+          {
+            "r": "Season 4 Round 12",
+            "p": 0,
+            "pos": 12
           }
         ],
         "rank": 171
@@ -41653,7 +42302,7 @@
         "name": "[bad]kkincaid97",
         "points": 0,
         "points_all": 0,
-        "rounds": 4,
+        "rounds": 5,
         "wins": 0,
         "podiums": {
           "gold": 0,
@@ -41662,9 +42311,9 @@
         },
         "top5": 0,
         "avg_pts": 0.0,
-        "avg_pos": 27.0,
+        "avg_pos": 25.4,
         "best_single": 0,
-        "best_pos": 23,
+        "best_pos": 19,
         "dropped": 0,
         "history": [
           {
@@ -41686,6 +42335,11 @@
             "r": "Season 4 Round 9",
             "p": 0,
             "pos": 28
+          },
+          {
+            "r": "Season 4 Round 12",
+            "p": 0,
+            "pos": 19
           }
         ],
         "rank": 178
@@ -41850,7 +42504,7 @@
         "name": "ActuallyRuben",
         "points": 0,
         "points_all": 0,
-        "rounds": 3,
+        "rounds": 4,
         "wins": 0,
         "podiums": {
           "gold": 0,
@@ -41859,9 +42513,9 @@
         },
         "top5": 0,
         "avg_pts": 0.0,
-        "avg_pos": 29.0,
+        "avg_pos": 26.8,
         "best_single": 0,
-        "best_pos": 28,
+        "best_pos": 20,
         "dropped": 0,
         "history": [
           {
@@ -41878,6 +42532,11 @@
             "r": "Season 4 Round 11",
             "p": 0,
             "pos": 29
+          },
+          {
+            "r": "Season 4 Round 12",
+            "p": 0,
+            "pos": 20
           }
         ],
         "rank": 185
@@ -42442,7 +43101,7 @@
         "name": "lavnos",
         "points": 0,
         "points_all": 0,
-        "rounds": 1,
+        "rounds": 2,
         "wins": 0,
         "podiums": {
           "gold": 0,
@@ -42451,44 +43110,23 @@
         },
         "top5": 0,
         "avg_pts": 0.0,
-        "avg_pos": 35.0,
+        "avg_pos": 24.5,
         "best_single": 0,
-        "best_pos": 35,
+        "best_pos": 14,
         "dropped": 0,
         "history": [
           {
             "r": "Season 4 Round 10",
             "p": 0,
             "pos": 35
+          },
+          {
+            "r": "Season 4 Round 12",
+            "p": 0,
+            "pos": 14
           }
         ],
         "rank": 207
-      },
-      {
-        "name": "[T7]Heart",
-        "points": 0,
-        "points_all": 0,
-        "rounds": 1,
-        "wins": 0,
-        "podiums": {
-          "gold": 0,
-          "silver": 0,
-          "bronze": 0
-        },
-        "top5": 0,
-        "avg_pts": 0.0,
-        "avg_pos": 17.0,
-        "best_single": 0,
-        "best_pos": 17,
-        "dropped": 0,
-        "history": [
-          {
-            "r": "Season 4 Round 11",
-            "p": 0,
-            "pos": 17
-          }
-        ],
-        "rank": 208
       },
       {
         "name": "Kodiak",
@@ -42514,7 +43152,7 @@
             "pos": 20
           }
         ],
-        "rank": 209
+        "rank": 208
       },
       {
         "name": "perdant",
@@ -42540,7 +43178,7 @@
             "pos": 26
           }
         ],
-        "rank": 210
+        "rank": 209
       },
       {
         "name": "Hunter",
@@ -42566,7 +43204,7 @@
             "pos": 30
           }
         ],
-        "rank": 211
+        "rank": 210
       },
       {
         "name": "Dango the Mango",
@@ -42592,7 +43230,7 @@
             "pos": 34
           }
         ],
-        "rank": 212
+        "rank": 211
       },
       {
         "name": "Der f\u00fcrchterliche Chancentod",
@@ -42618,7 +43256,59 @@
             "pos": 34
           }
         ],
+        "rank": 212
+      },
+      {
+        "name": "Ethan",
+        "points": 0,
+        "points_all": 0,
+        "rounds": 1,
+        "wins": 0,
+        "podiums": {
+          "gold": 0,
+          "silver": 0,
+          "bronze": 0
+        },
+        "top5": 0,
+        "avg_pts": 0.0,
+        "avg_pos": 21.0,
+        "best_single": 0,
+        "best_pos": 21,
+        "dropped": 0,
+        "history": [
+          {
+            "r": "Season 4 Round 12",
+            "p": 0,
+            "pos": 21
+          }
+        ],
         "rank": 213
+      },
+      {
+        "name": "Geoloco",
+        "points": 0,
+        "points_all": 0,
+        "rounds": 1,
+        "wins": 0,
+        "podiums": {
+          "gold": 0,
+          "silver": 0,
+          "bronze": 0
+        },
+        "top5": 0,
+        "avg_pts": 0.0,
+        "avg_pos": 24.0,
+        "best_single": 0,
+        "best_pos": 24,
+        "dropped": 0,
+        "history": [
+          {
+            "r": "Season 4 Round 12",
+            "p": 0,
+            "pos": 24
+          }
+        ],
+        "rank": 214
       }
     ],
     "round_strengths": {},
@@ -42649,7 +43339,8 @@
       "Season 4 Round 8": "2026-11-04",
       "Season 4 Round 9": "2026-11-11",
       "Season 4 Round 10": "2026-11-18",
-      "Season 4 Round 11": "2026-11-25"
+      "Season 4 Round 11": "2026-11-25",
+      "Season 4 Round 12": "2026-12-02"
     }
   }
 }
