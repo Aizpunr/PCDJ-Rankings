@@ -219,5 +219,26 @@
       "[MMM]Victor",
       "[D34D] An Actual g00se"
     ]
+  },
+  "Petite Cup 63": {
+    "season": "Season 4",
+    "round": "Round 13",
+    "xlsx": "Petite Cups 61-65.xlsx",
+    "date": "2026-12-09",
+    "community": 62,
+    "maps": [
+      {
+        "name": "Chill vibes - PCDJ #62",
+        "mapper": "L3mmy"
+      },
+      {
+        "name": "PCDJ #62 - Magnetic Ribbon",
+        "mapper": "[CSC]K410K3N"
+      }
+    ],
+    "maps_label": "Maps: Chill vibes - PCDJ #62 by L3mmy + PCDJ #62 - Magnetic Ribbon by [CSC]K410K3N",
+    "excluded": [
+      "[CSC]K410K3N"
+    ]
   }
 }
