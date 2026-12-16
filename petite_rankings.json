@@ -18630,7 +18630,7 @@
         "name": "variableferret",
         "points": 0,
         "points_all": 0,
-        "rounds": 8,
+        "rounds": 7,
         "wins": 0,
         "podiums": {
           "gold": 0,
@@ -18639,7 +18639,7 @@
         },
         "top5": 0,
         "avg_pts": 0.0,
-        "avg_pos": 21.2,
+        "avg_pos": 19.6,
         "best_single": 0,
         "best_pos": 12,
         "dropped": 0,
@@ -18678,11 +18678,6 @@
             "r": "Round 12",
             "p": 0,
             "pos": 12
-          },
-          {
-            "r": "Round 14",
-            "p": 0,
-            "pos": 33
           }
         ],
         "rank": 60
@@ -23719,7 +23714,7 @@
         "name": "variableferret",
         "points": 0,
         "points_all": 0,
-        "rounds": 8,
+        "rounds": 7,
         "wins": 0,
         "podiums": {
           "gold": 0,
@@ -23728,7 +23723,7 @@
         },
         "top5": 0,
         "avg_pts": 0.0,
-        "avg_pos": 21.2,
+        "avg_pos": 19.6,
         "best_single": 0,
         "best_pos": 12,
         "dropped": 0,
@@ -23767,11 +23762,6 @@
             "r": "Round 12",
             "p": 0,
             "pos": 12
-          },
-          {
-            "r": "Round 14",
-            "p": 0,
-            "pos": 33
           }
         ],
         "rank": 60
@@ -34490,7 +34480,7 @@
         "name": "variableferret",
         "points": 0,
         "points_all": 0,
-        "rounds": 8,
+        "rounds": 7,
         "wins": 0,
         "podiums": {
           "gold": 0,
@@ -34499,7 +34489,7 @@
         },
         "top5": 0,
         "avg_pts": 0.0,
-        "avg_pos": 21.2,
+        "avg_pos": 19.6,
         "best_single": 0,
         "best_pos": 12,
         "dropped": 0,
@@ -34538,11 +34528,6 @@
             "r": "Season 4 Round 12",
             "p": 0,
             "pos": 12
-          },
-          {
-            "r": "Season 4 Round 14",
-            "p": 0,
-            "pos": 33
           }
         ],
         "rank": 185
@@ -44000,7 +43985,7 @@
         "name": "variableferret",
         "points": 0,
         "points_all": 0,
-        "rounds": 8,
+        "rounds": 7,
         "wins": 0,
         "podiums": {
           "gold": 0,
@@ -44009,7 +43994,7 @@
         },
         "top5": 0,
         "avg_pts": 0.0,
-        "avg_pos": 21.2,
+        "avg_pos": 19.6,
         "best_single": 0,
         "best_pos": 12,
         "dropped": 0,
@@ -44048,11 +44033,6 @@
             "r": "Season 4 Round 12",
             "p": 0,
             "pos": 12
-          },
-          {
-            "r": "Season 4 Round 14",
-            "p": 0,
-            "pos": 33
           }
         ],
         "rank": 171

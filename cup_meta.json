@@ -259,6 +259,8 @@
       }
     ],
     "maps_label": "Maps: PCDJ 63 - Mirror World by ioi8 + zeus1 by Zeus",
-    "excluded": []
+    "excluded": [
+      "[CSC] variableferret"
+    ]
   }
 }
