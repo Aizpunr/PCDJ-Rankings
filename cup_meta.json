@@ -238,7 +238,27 @@
     ],
     "maps_label": "Maps: Chill vibes - PCDJ #62 by L3mmy + PCDJ #62 - Magnetic Ribbon by [CSC]K410K3N",
     "excluded": [
-      "[CSC]K410K3N"
+      "[CSC]K410K3N",
+      "[CSC] variableferret"
     ]
+  },
+  "Petite Cup 64": {
+    "season": "Season 4",
+    "round": "Round 14",
+    "xlsx": "Petite Cups 61-65.xlsx",
+    "date": "2026-12-16",
+    "community": 63,
+    "maps": [
+      {
+        "name": "PCDJ 63 - Mirror World",
+        "mapper": "ioi8"
+      },
+      {
+        "name": "zeus1",
+        "mapper": "Zeus"
+      }
+    ],
+    "maps_label": "Maps: PCDJ 63 - Mirror World by ioi8 + zeus1 by Zeus",
+    "excluded": []
   }
 }
